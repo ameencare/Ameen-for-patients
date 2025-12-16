@@ -367,11 +367,21 @@ input, select, textarea {
 }
 
 .brand-logo {
-    width: clamp(100px, 25vw, 140px);
+    width: clamp(120px, 30vw, 160px);
     height: auto;
-    margin: 0 auto 16px;
+    margin: 0 auto 20px;
     display: block;
-    filter: drop-shadow(0 4px 12px rgba(62, 180, 137, 0.2));
+    filter: drop-shadow(0 8px 20px rgba(62, 180, 137, 0.25));
+    animation: logoFloat 4s ease-in-out infinite;
+}
+
+@keyframes logoFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
 }
 
 .company-name {
