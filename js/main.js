@@ -163,9 +163,13 @@ function configureDatePicker() {
  * Initialize all event listeners
  */
 function initEventListeners() {
-    // Mobile menu toggle
-    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-    mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+    // Mobile menu toggle (only if elements exist)
+    if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    }
+    if (mobileMenuOverlay) {
+        mobileMenuOverlay.addEventListener('click', closeMobileMenu);
+    }
     
     // Desktop navigation links
     navLinks.forEach(link => {
