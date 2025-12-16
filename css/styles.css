@@ -343,7 +343,7 @@ input, select, textarea {
 
 /* Hero Widget */
 .hero-widget {
-    background: linear-gradient(135deg, #1e3a5f 0%, #152a45 50%, #0f1f33 100%);
+    background: #ffffff;
     border: none;
     border-radius: var(--radius-xl);
     padding: clamp(32px, 8vw, 48px);
