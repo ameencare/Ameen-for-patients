@@ -27,7 +27,8 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 - **Language**: Arabic (RTL layout)
 - **Font**: Cairo (Google Fonts)
 - **Color Palette**: Ameen brand gradient - Green (#3EB489) to Blue (#3B9FD8)
-- **Responsive**: Mobile-first design with breakpoints at 640px, 768px, and 1024px
+- **Design Style**: Modern app-like UI with glassmorphism, soft shadows, and card elevation
+- **Responsive**: Mobile-first design with clamp-based typography and breakpoints at 640px, 768px, and 1024px
 - **Brand Assets**: Logo stored in /assets/logo.png
 
 ## Running the Application
@@ -38,6 +39,7 @@ python server.py
 ```
 
 ## Recent Changes
+- December 2024: Complete UI redesign to modern app-like card layout with glassmorphism and elevated cards
 - December 2024: Updated with Ameen brand logo and green-to-blue gradient color palette
 - Initial creation (December 2024)
 
