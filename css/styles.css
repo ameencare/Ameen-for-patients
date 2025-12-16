@@ -559,11 +559,11 @@ input, select, textarea {
 
 /* Social Widget - Compact Footer Style */
 .social-widget {
-    padding: 14px 16px;
+    padding: 10px 12px;
     background: var(--widget-bg);
     backdrop-filter: blur(20px);
     border: 1px solid var(--widget-border);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-md);
     box-shadow: var(--widget-shadow);
 }
 
@@ -572,12 +572,12 @@ input, select, textarea {
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
 }
 
 .social-icon {
-    width: 40px;
-    height: 40px;
+    width: 32px;
+    height: 32px;
     background: var(--bg-tertiary);
     border-radius: 50%;
     display: flex;
@@ -588,8 +588,8 @@ input, select, textarea {
 }
 
 .social-icon svg {
-    width: 18px;
-    height: 18px;
+    width: 14px;
+    height: 14px;
 }
 
 .social-icon:hover {
