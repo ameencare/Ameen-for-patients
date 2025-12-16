@@ -35,7 +35,7 @@
     --success-color: #10B981;
     --error-color: #EF4444;
     --accent-orange: #F59E0B;
-    --accent-purple: #8B5CF6;
+    --accent-purple: #10B981;
     
     /* Border Radius - Widget style */
     --radius-sm: 12px;
@@ -292,8 +292,7 @@ input, select, textarea {
 /* Main Content */
 /* ==================== */
 .main-content {
-    padding-top: 64px;
-    min-height: calc(100vh - 64px);
+    min-height: 100vh;
 }
 
 /* Pages */
@@ -494,8 +493,8 @@ input, select, textarea {
 }
 
 .widget-icon.purple {
-    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
-    box-shadow: 0 6px 16px rgba(139, 92, 246, 0.35);
+    background: linear-gradient(135deg, #10B981, #10B981);
+    box-shadow: 0 6px 16px rgb(16, 185, 129, 0.35);
 }
 
 .widget-icon.orange {
