@@ -7,6 +7,8 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 ```
 /
 ├── index.html          # Main HTML file with all pages
+├── assets/
+│   └── logo.png        # Ameen brand logo
 ├── css/
 │   └── styles.css      # All styles with RTL support and animations
 ├── js/
@@ -24,8 +26,9 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 ## Technical Details
 - **Language**: Arabic (RTL layout)
 - **Font**: Cairo (Google Fonts)
-- **Color Palette**: Professional healthcare teal/green (#0D9488) with neutral grays
+- **Color Palette**: Ameen brand gradient - Green (#3EB489) to Blue (#3B9FD8)
 - **Responsive**: Mobile-first design with breakpoints at 640px, 768px, and 1024px
+- **Brand Assets**: Logo stored in /assets/logo.png
 
 ## Running the Application
 The application runs on a simple Python HTTP server on port 5000.
@@ -35,6 +38,7 @@ python server.py
 ```
 
 ## Recent Changes
+- December 2024: Updated with Ameen brand logo and green-to-blue gradient color palette
 - Initial creation (December 2024)
 
 ## User Preferences

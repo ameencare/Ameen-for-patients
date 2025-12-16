@@ -2,14 +2,18 @@
 /* CSS Variables & Reset */
 /* ==================== */
 :root {
-    /* Primary Colors - Professional Healthcare Palette */
-    --primary-color: #0D9488;
-    --primary-dark: #0F766E;
-    --primary-light: #14B8A6;
+    /* Primary Colors - Ameen Brand Palette (Green to Blue Gradient) */
+    --primary-color: #3EB489;
+    --primary-dark: #2E9B74;
+    --primary-light: #5DC4A0;
     
-    /* Secondary Colors */
-    --secondary-color: #1E40AF;
-    --secondary-light: #3B82F6;
+    /* Secondary Colors - Blue accent from logo */
+    --secondary-color: #3B9FD8;
+    --secondary-light: #5BB8E8;
+    
+    /* Brand Gradient */
+    --brand-gradient: linear-gradient(135deg, #3EB489 0%, #3B9FD8 100%);
+    --brand-gradient-hover: linear-gradient(135deg, #2E9B74 0%, #2A8BC4 100%);
     
     /* Neutral Colors */
     --text-primary: #1F2937;
@@ -128,7 +132,7 @@ input, select, textarea {
 
 .nav-link.active {
     color: var(--primary-color);
-    background: rgba(13, 148, 136, 0.1);
+    background: rgba(62, 180, 137, 0.1);
 }
 
 /* Mobile Menu Button */
@@ -211,7 +215,7 @@ input, select, textarea {
 .mobile-link:hover,
 .mobile-link.active {
     color: var(--primary-color);
-    background: rgba(13, 148, 136, 0.1);
+    background: rgba(62, 180, 137, 0.1);
 }
 
 /* Desktop Navigation */
@@ -285,17 +289,22 @@ input, select, textarea {
     margin-bottom: 24px;
 }
 
-.logo-circle {
-    width: 120px;
-    height: 120px;
+.brand-logo {
+    width: 180px;
+    height: auto;
     margin: 0 auto;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: var(--shadow-lg);
-    animation: pulse 2s infinite;
+    display: block;
+    animation: logoFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 10px 20px rgba(62, 180, 137, 0.3));
+}
+
+@keyframes logoFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
 }
 
 @keyframes pulse {
@@ -305,14 +314,8 @@ input, select, textarea {
     }
     50% {
         transform: scale(1.02);
-        box-shadow: 0 0 0 20px rgba(13, 148, 136, 0.1);
+        box-shadow: 0 0 0 20px rgba(62, 180, 137, 0.1);
     }
-}
-
-.logo-text {
-    font-size: 2rem;
-    font-weight: 700;
-    color: white;
 }
 
 /* Company Info */
@@ -393,7 +396,7 @@ input, select, textarea {
 .card-icon {
     width: 56px;
     height: 56px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    background: var(--brand-gradient);
     border-radius: var(--radius-md);
     display: flex;
     align-items: center;
@@ -479,7 +482,7 @@ input, select, textarea {
 .image-placeholder {
     width: 100px;
     height: 100px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    background: var(--brand-gradient);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -517,7 +520,7 @@ input, select, textarea {
 .specialty {
     display: inline-block;
     padding: 4px 16px;
-    background: rgba(13, 148, 136, 0.1);
+    background: rgba(62, 180, 137, 0.1);
     color: var(--primary-color);
     border-radius: var(--radius-full);
     font-size: 0.9rem;
@@ -535,7 +538,7 @@ input, select, textarea {
 .book-btn {
     width: 100%;
     padding: 12px 24px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    background: var(--brand-gradient);
     color: white;
     font-size: 1rem;
     font-weight: 600;
@@ -544,6 +547,7 @@ input, select, textarea {
 }
 
 .book-btn:hover {
+    background: var(--brand-gradient-hover);
     transform: scale(1.02);
     box-shadow: var(--shadow-md);
 }
@@ -605,7 +609,7 @@ input, select, textarea {
 .submit-btn {
     width: 100%;
     padding: 16px 32px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    background: var(--brand-gradient);
     color: white;
     font-size: 1.1rem;
     font-weight: 600;
@@ -615,6 +619,12 @@ input, select, textarea {
     justify-content: center;
     gap: 12px;
     transition: all var(--transition-fast);
+}
+
+.submit-btn:hover {
+    background: var(--brand-gradient-hover);
+    transform: scale(1.02);
+    box-shadow: var(--shadow-lg);
 }
 
 .submit-btn svg {
@@ -649,7 +659,7 @@ input, select, textarea {
 .success-icon {
     width: 80px;
     height: 80px;
-    background: linear-gradient(135deg, var(--success-color), #34D399);
+    background: var(--brand-gradient);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -732,7 +742,7 @@ input, select, textarea {
 .profile-title {
     display: inline-block;
     padding: 8px 24px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    background: var(--brand-gradient);
     color: white;
     border-radius: var(--radius-full);
     font-size: 1rem;
@@ -766,7 +776,7 @@ input, select, textarea {
 
 /* Vision Card */
 .vision-card {
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    background: var(--brand-gradient);
     color: white;
     position: relative;
     overflow: hidden;
@@ -839,7 +849,7 @@ input, select, textarea {
 .value-icon {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, rgba(13, 148, 136, 0.1), rgba(13, 148, 136, 0.2));
+    background: linear-gradient(135deg, rgba(62, 180, 137, 0.1), rgba(59, 159, 216, 0.15));
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -855,7 +865,7 @@ input, select, textarea {
 }
 
 .value-item:hover .value-icon {
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    background: var(--brand-gradient);
     transform: scale(1.1);
 }
 
