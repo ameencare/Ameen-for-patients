@@ -557,6 +557,12 @@ input, select, textarea {
     transform: translateX(-4px);
 }
 
+/* Top Widget (standalone before hero) */
+.widget-top {
+    width: 100%;
+    margin-bottom: clamp(16px, 4vw, 24px);
+}
+
 /* Social Widget */
 .social-widget {
     background: transparent;
