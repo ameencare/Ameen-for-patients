@@ -14,7 +14,7 @@ const mobileMenu = document.querySelector('.mobile-menu');
 const mobileMenuOverlay = document.querySelector('.mobile-menu-overlay');
 const navLinks = document.querySelectorAll('.nav-link');
 const mobileLinks = document.querySelectorAll('.mobile-link');
-const navCards = document.querySelectorAll('.nav-card');
+const navWidgets = document.querySelectorAll('.widget[data-page]');
 const pages = document.querySelectorAll('.page');
 const bookBtns = document.querySelectorAll('.book-btn');
 const bookingForm = document.getElementById('booking-form');
@@ -183,11 +183,11 @@ function initEventListeners() {
         });
     });
     
-    // Navigation cards on home page
-    navCards.forEach(card => {
-        card.addEventListener('click', (e) => {
+    // Navigation widgets on home page
+    navWidgets.forEach(widget => {
+        widget.addEventListener('click', (e) => {
             e.preventDefault();
-            navigateToPage(card.dataset.page);
+            navigateToPage(widget.dataset.page);
         });
     });
     
