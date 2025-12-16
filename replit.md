@@ -18,7 +18,7 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 ```
 
 ## Features
-- **Home Page**: Company logo, name, description, social media icons (X, Instagram, LinkedIn, TikTok), and navigation cards
+- **Home Page**: Bento-style widget dashboard with hero widget, navigation widgets, social icons, and info widgets
 - **Specialists Page**: Grid of specialist cards with profile images, names, specialties, bios, and booking buttons
 - **Booking Page**: Complete booking form with validation and success confirmation
 - **About Page**: Founder profile with bio, vision statement, and company values
@@ -27,8 +27,9 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 - **Language**: Arabic (RTL layout)
 - **Font**: Cairo (Google Fonts)
 - **Color Palette**: Ameen brand gradient - Green (#3EB489) to Blue (#3B9FD8)
-- **Design Style**: Modern app-like UI with glassmorphism, soft shadows, and card elevation
-- **Responsive**: Mobile-first design with clamp-based typography and breakpoints at 640px, 768px, and 1024px
+- **Design Style**: Bento-style widget dashboard with glassmorphism, varied widget sizes, status pills, and floating blur blobs
+- **Widget Layout**: CSS Grid with responsive breakpoints - single column ≤480px, two columns 481px+
+- **Responsive**: Mobile-first design with clamp-based typography
 - **Brand Assets**: Logo stored in /assets/logo.png
 
 ## Running the Application
@@ -39,6 +40,8 @@ python server.py
 ```
 
 ## Recent Changes
+- December 2024: Redesigned to bento-style widget dashboard with varied widget sizes (hero, medium, small)
+- December 2024: Added status pills, info widgets, floating blur backgrounds, and animated entrance effects
 - December 2024: Complete UI redesign to modern app-like card layout with glassmorphism and elevated cards
 - December 2024: Updated with Ameen brand logo and green-to-blue gradient color palette
 - Initial creation (December 2024)
