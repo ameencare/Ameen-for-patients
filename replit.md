@@ -1,0 +1,45 @@
+# Ameen Home Healthcare - Arabic RTL Web Application
+
+## Overview
+A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a Linktree alternative for a home healthcare company. Built with vanilla HTML, CSS, and JavaScript without any frameworks.
+
+## Project Structure
+```
+/
+├── index.html          # Main HTML file with all pages
+├── css/
+│   └── styles.css      # All styles with RTL support and animations
+├── js/
+│   └── main.js         # JavaScript for navigation and form handling
+├── server.py           # Simple Python HTTP server
+└── replit.md           # This documentation file
+```
+
+## Features
+- **Home Page**: Company logo, name, description, social media icons (X, Instagram, LinkedIn, TikTok), and navigation cards
+- **Specialists Page**: Grid of specialist cards with profile images, names, specialties, bios, and booking buttons
+- **Booking Page**: Complete booking form with validation and success confirmation
+- **About Page**: Founder profile with bio, vision statement, and company values
+
+## Technical Details
+- **Language**: Arabic (RTL layout)
+- **Font**: Cairo (Google Fonts)
+- **Color Palette**: Professional healthcare teal/green (#0D9488) with neutral grays
+- **Responsive**: Mobile-first design with breakpoints at 640px, 768px, and 1024px
+
+## Running the Application
+The application runs on a simple Python HTTP server on port 5000.
+
+```bash
+python server.py
+```
+
+## Recent Changes
+- Initial creation (December 2024)
+
+## User Preferences
+- Clean, professional UI
+- Card-based design
+- Arabic RTL layout
+- Mobile-first approach
+- No external frameworks
