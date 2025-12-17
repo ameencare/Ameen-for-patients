@@ -344,8 +344,8 @@ input, select, textarea {
 /* Hero Widget */
 .hero-section {
     text-align: center;
-    margin-bottom: clamp(28px, 5vw, 40px);
-    padding: clamp(32px, 6vw, 48px) clamp(16px, 4vw, 20px);
+    margin-bottom: clamp(12px, 3vw, 16px);
+    padding: clamp(16px, 4vw, 20px);
 }
 
 .logo-container {
@@ -355,7 +355,7 @@ input, select, textarea {
     border-radius: var(--radius-lg);
     padding: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-    margin-bottom: 24px;
+    margin-bottom: 12px;
 }
 
 .brand-logo {
@@ -376,38 +376,31 @@ input, select, textarea {
 }
 
 .company-name {
-    font-family: 'IBM Plex Sans Arabic', sans-serif;
-    font-size: clamp(40px, 5.5vw, 64px);
+    font-size: var(--font-size-lg);
     font-weight: 700;
-    letter-spacing: -0.8px;
-    color: #0B1220;
-    margin-bottom: 16px;
-    line-height: 1.15;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+    line-height: 1.3;
 }
 
 .company-description {
-    font-family: 'IBM Plex Sans Arabic', sans-serif;
-    font-size: clamp(17px, 2.2vw, 21px);
-    font-weight: 400;
-    color: #111827;
-    line-height: 2;
-    max-width: 560px;
-    margin: 0 auto 28px auto;
+    color: var(--text-secondary);
+    font-size: var(--font-size-xs);
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
 /* Status Pill */
 .status-pill {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
     padding: 8px 16px;
-    background: rgba(255, 255, 255, 0.75);
-    border-radius: 999px;
-    font-family: 'IBM Plex Sans Arabic', sans-serif;
-    font-size: 14px;
+    background: rgba(16, 185, 129, 0.1);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
     font-weight: 600;
-    color: #15803D;
-    letter-spacing: 0.3px;
+    color: var(--success-color);
 }
 
 .status-dot {
