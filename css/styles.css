@@ -416,6 +416,18 @@ input, select, textarea {
     50% { opacity: 0.5; transform: scale(1.2); }
 }
 
+.status-pill.prominent {
+    background: var(--success-color);
+    color: #FFFFFF;
+    padding: 10px 20px;
+    font-size: var(--font-size-sm);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.status-pill.prominent .status-dot {
+    background: #FFFFFF;
+}
+
 /* Widget Grid */
 .widget-grid {
     display: grid;
