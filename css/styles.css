@@ -816,6 +816,24 @@ input, select, textarea {
     transform: scale(0.98);
 }
 
+.cta-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cta-btn.secondary {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    box-shadow: none;
+}
+
+.cta-btn.secondary:hover {
+    background: rgba(62, 180, 137, 0.1);
+    box-shadow: none;
+}
+
 /* Page Header */
 .page-header {
     text-align: center;
