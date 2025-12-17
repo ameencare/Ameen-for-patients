@@ -348,12 +348,6 @@ input, select, textarea {
     padding: clamp(16px, 4vw, 20px);
 }
 
-.hero-section .company-name,
-.hero-section .company-description {
-    color: #FFFFFF;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-}
-
 .logo-container {
     display: inline-block;
     background: #FFFFFF;
