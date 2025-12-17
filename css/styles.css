@@ -348,8 +348,8 @@ input, select, textarea {
     -webkit-backdrop-filter: blur(20px);
     border: 1px solid var(--widget-border);
     border-radius: var(--radius-xl);
-    padding: clamp(24px, 6vw, 36px);
-    margin-bottom: clamp(16px, 4vw, 20px);
+    padding: clamp(16px, 4vw, 20px);
+    margin-bottom: clamp(12px, 3vw, 16px);
     box-shadow: var(--widget-shadow);
     text-align: center;
     position: relative;
@@ -367,9 +367,9 @@ input, select, textarea {
 }
 
 .brand-logo {
-    width: clamp(120px, 30vw, 160px);
+    width: clamp(80px, 20vw, 100px);
     height: auto;
-    margin: 0 auto 20px;
+    margin: 0 auto 12px;
     display: block;
     filter: drop-shadow(0 8px 20px rgba(62, 180, 137, 0.25));
     animation: logoFloat 4s ease-in-out infinite;
@@ -385,18 +385,18 @@ input, select, textarea {
 }
 
 .company-name {
-    font-size: var(--font-size-xl);
+    font-size: var(--font-size-lg);
     font-weight: 700;
     color: var(--text-primary);
-    margin-bottom: 8px;
+    margin-bottom: 6px;
     line-height: 1.3;
 }
 
 .company-description {
     color: var(--text-secondary);
-    font-size: var(--font-size-sm);
-    line-height: 1.7;
-    margin-bottom: 20px;
+    font-size: var(--font-size-xs);
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
 /* Status Pill */
