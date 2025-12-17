@@ -18,10 +18,11 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 ```
 
 ## Features
-- **Home Page**: Bento-style widget dashboard with hero widget, navigation widgets, social icons, and info widgets
-- **Specialists Page**: Grid of specialist cards with profile images, names, specialties, bios, and booking buttons
-- **Booking Page**: Complete booking form with validation and success confirmation
-- **About Page**: Founder profile with bio, vision statement, and company values
+- **Home Page**: Bento-style widget dashboard with hero widget, services grid, navigation widgets, social icons, and info widgets
+- **Services Section**: 7 clickable service cards (العلاج الطبيعي، العلاج الوظيفي، علاج النطق والبلع، التغذية العلاجية، زيارة الطبيب، التمريض، المرافق الصحي)
+- **Service Detail Pages**: Individual pages for each service with full Arabic content, pricing, and booking CTA
+- **Specialists Page**: Grid of specialist cards with names and specialties
+- **Booking Page**: Complete booking form with service selection
 
 ## Technical Details
 - **Language**: Arabic (RTL layout)
@@ -40,9 +41,9 @@ python server.py
 ```
 
 ## Recent Changes
+- December 2024: Added Services widget with 7 clickable service cards and individual service detail pages
+- December 2024: Applied custom gradient background (#4399B4 → #7ABF8A) and solid white widgets
 - December 2024: Redesigned to bento-style widget dashboard with varied widget sizes (hero, medium, small)
-- December 2024: Added status pills, info widgets, floating blur backgrounds, and animated entrance effects
-- December 2024: Complete UI redesign to modern app-like card layout with glassmorphism and elevated cards
 - December 2024: Updated with Ameen brand logo and green-to-blue gradient color palette
 - Initial creation (December 2024)
 
