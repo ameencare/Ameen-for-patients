@@ -14,7 +14,7 @@
     /* Brand Gradients */
     --brand-gradient: linear-gradient(135deg, #3EB489 0%, #3B9FD8 100%);
     --brand-gradient-hover: linear-gradient(135deg, #2E9B74 0%, #2A8BC4 100%);
-    --bg-gradient: linear-gradient(160deg, #e8f5f0 0%, #e3f2fd 50%, #f0fdf4 100%);
+    --bg-gradient: linear-gradient(180deg, #7ABF8A 0%, #50A2AA 33%, #5BA9A2 66%, #4399B4 100%);
     --widget-glow: 0 20px 50px rgba(62, 180, 137, 0.12), 0 8px 20px rgba(59, 159, 216, 0.08);
     
     /* Neutral Colors */
