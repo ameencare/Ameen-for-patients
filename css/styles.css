@@ -342,34 +342,25 @@ input, select, textarea {
 }
 
 /* Hero Widget */
-.hero-widget {
-    background: var(--widget-bg);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border: 1px solid var(--widget-border);
-    border-radius: var(--radius-xl);
-    padding: clamp(16px, 4vw, 20px);
-    margin-bottom: clamp(12px, 3vw, 16px);
-    box-shadow: var(--widget-shadow);
+.hero-section {
     text-align: center;
-    position: relative;
-    overflow: hidden;
+    margin-bottom: clamp(12px, 3vw, 16px);
+    padding: clamp(16px, 4vw, 20px);
 }
 
-.hero-widget::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: var(--brand-gradient);
+.logo-container {
+    display: inline-block;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: var(--radius-lg);
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 12px;
 }
 
 .brand-logo {
     width: clamp(80px, 20vw, 100px);
     height: auto;
-    margin: 0 auto 12px;
     display: block;
     filter: drop-shadow(0 8px 20px rgba(62, 180, 137, 0.25));
     animation: logoFloat 4s ease-in-out infinite;
@@ -1473,7 +1464,7 @@ input, select, textarea {
     }
 }
 
-.hero-widget { animation: fadeInUp 0.5s ease 0.1s forwards; opacity: 0; }
+.hero-section { animation: fadeInUp 0.5s ease 0.1s forwards; opacity: 0; }
 .widget-grid .widget:nth-child(1) { animation: fadeInUp 0.5s ease 0.2s forwards; opacity: 0; }
 .widget-grid .widget:nth-child(2) { animation: fadeInUp 0.5s ease 0.25s forwards; opacity: 0; }
 .widget-grid .widget:nth-child(3) { animation: fadeInUp 0.5s ease 0.3s forwards; opacity: 0; }
