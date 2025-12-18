@@ -120,6 +120,139 @@ function initEventListeners() {
  */
 function init() {
     initEventListeners();
+    initReviewsCarousel();
+}
+
+// ==========================================
+// Reviews Carousel
+// ==========================================
+
+function initReviewsCarousel() {
+    const carousel = document.getElementById('reviewsCarousel');
+    const track = carousel?.querySelector('.reviews-track');
+    const dotsContainer = document.getElementById('reviewsDots');
+    
+    if (!carousel || !track || !dotsContainer) return;
+    
+    const cards = track.querySelectorAll('.review-card');
+    const totalCards = cards.length;
+    let currentIndex = 0;
+    let startX = 0;
+    let currentTranslate = 0;
+    let prevTranslate = 0;
+    let isDragging = false;
+    let autoSlideInterval;
+    
+    function getCardsPerView() {
+        return window.innerWidth >= 481 ? 2 : 1;
+    }
+    
+    function getMaxIndex() {
+        const cardsPerView = getCardsPerView();
+        return Math.max(0, totalCards - cardsPerView);
+    }
+    
+    function createDots() {
+        dotsContainer.innerHTML = '';
+        const maxIndex = getMaxIndex();
+        for (let i = 0; i <= maxIndex; i++) {
+            const dot = document.createElement('button');
+            dot.className = 'dot' + (i === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', `Review ${i + 1}`);
+            dot.addEventListener('click', () => goToSlide(i));
+            dotsContainer.appendChild(dot);
+        }
+    }
+    
+    function updateDots() {
+        const dots = dotsContainer.querySelectorAll('.dot');
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === currentIndex);
+        });
+    }
+    
+    function goToSlide(index) {
+        const maxIndex = getMaxIndex();
+        currentIndex = Math.max(0, Math.min(index, maxIndex));
+        const cardsPerView = getCardsPerView();
+        const slideWidth = 100 / cardsPerView;
+        currentTranslate = currentIndex * slideWidth;
+        track.style.transform = `translateX(${currentTranslate}%)`;
+        prevTranslate = currentTranslate;
+        updateDots();
+    }
+    
+    function nextSlide() {
+        const maxIndex = getMaxIndex();
+        goToSlide(currentIndex >= maxIndex ? 0 : currentIndex + 1);
+    }
+    
+    function startAutoSlide() {
+        stopAutoSlide();
+        autoSlideInterval = setInterval(nextSlide, 4000);
+    }
+    
+    function stopAutoSlide() {
+        if (autoSlideInterval) {
+            clearInterval(autoSlideInterval);
+        }
+    }
+    
+    function handleTouchStart(e) {
+        isDragging = true;
+        startX = e.type.includes('mouse') ? e.pageX : e.touches[0].clientX;
+        track.style.transition = 'none';
+        stopAutoSlide();
+    }
+    
+    function handleTouchMove(e) {
+        if (!isDragging) return;
+        const currentX = e.type.includes('mouse') ? e.pageX : e.touches[0].clientX;
+        const diff = startX - currentX;
+        const cardsPerView = getCardsPerView();
+        const slideWidth = carousel.offsetWidth / cardsPerView;
+        const movePercent = (diff / slideWidth) * (100 / cardsPerView);
+        currentTranslate = prevTranslate + movePercent;
+        track.style.transform = `translateX(${-currentTranslate}%)`;
+    }
+    
+    function handleTouchEnd() {
+        if (!isDragging) return;
+        isDragging = false;
+        track.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+        
+        const cardsPerView = getCardsPerView();
+        const slideWidth = 100 / cardsPerView;
+        const movedSlides = (currentTranslate - prevTranslate) / slideWidth;
+        
+        if (movedSlides > 0.2) {
+            goToSlide(currentIndex + 1);
+        } else if (movedSlides < -0.2) {
+            goToSlide(currentIndex - 1);
+        } else {
+            goToSlide(currentIndex);
+        }
+        
+        startAutoSlide();
+    }
+    
+    track.addEventListener('touchstart', handleTouchStart, { passive: true });
+    track.addEventListener('touchmove', handleTouchMove, { passive: true });
+    track.addEventListener('touchend', handleTouchEnd);
+    track.addEventListener('mousedown', handleTouchStart);
+    track.addEventListener('mousemove', handleTouchMove);
+    track.addEventListener('mouseup', handleTouchEnd);
+    track.addEventListener('mouseleave', () => {
+        if (isDragging) handleTouchEnd();
+    });
+    
+    window.addEventListener('resize', () => {
+        createDots();
+        goToSlide(Math.min(currentIndex, getMaxIndex()));
+    });
+    
+    createDots();
+    startAutoSlide();
 }
 
 // Run initialization when DOM is ready

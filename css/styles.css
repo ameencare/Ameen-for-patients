@@ -571,6 +571,100 @@ input, select, textarea {
     gap: 12px;
 }
 
+/* ==================== */
+/* Customer Reviews Carousel */
+/* ==================== */
+.reviews-section {
+    margin-top: 16px;
+    width: 100%;
+}
+
+.reviews-title {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    margin-bottom: 16px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.reviews-carousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    touch-action: pan-y;
+}
+
+.reviews-track {
+    display: flex;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    cursor: grab;
+}
+
+.reviews-track:active {
+    cursor: grabbing;
+}
+
+.review-card {
+    flex: 0 0 100%;
+    min-width: 100%;
+    padding: 0 4px;
+    box-sizing: border-box;
+}
+
+.review-card img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: white;
+}
+
+.reviews-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.reviews-dots .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.reviews-dots .dot.active {
+    background: white;
+    transform: scale(1.2);
+}
+
+.reviews-dots .dot:hover {
+    background: rgba(255, 255, 255, 0.7);
+}
+
+@media (min-width: 481px) {
+    .review-card {
+        flex: 0 0 50%;
+        min-width: 50%;
+    }
+}
+
+@media (min-width: 768px) {
+    .reviews-section {
+        margin-top: 24px;
+    }
+    
+    .reviews-title {
+        font-size: var(--font-size-xl);
+    }
+}
+
 .social-icon {
     width: 48px;
     height: 48px;

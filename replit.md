@@ -41,6 +41,9 @@ python server.py
 ```
 
 ## Recent Changes
+- December 2024: Added customer reviews carousel with swipe/touch support, auto-slide, and dot navigation
+- December 2024: Added external booking integration - all booking buttons link to booking.ameen.care/enquire
+- December 2024: Added free consultation button for 4 services (Physiotherapy, Occupational, Speech, Nutrition) linking to Airtable form
 - December 2024: Added Services widget with 7 clickable service cards and individual service detail pages
 - December 2024: Applied custom gradient background (#4399B4 → #7ABF8A) and solid white widgets
 - December 2024: Redesigned to bento-style widget dashboard with varied widget sizes (hero, medium, small)
