@@ -567,14 +567,20 @@ input, select, textarea {
 .phone-link {
     font-size: var(--font-size-base);
     font-weight: 600;
-    color: var(--text-secondary);
+    color: white;
     text-decoration: none;
     direction: ltr;
-    transition: color var(--transition-fast);
+    transition: opacity var(--transition-fast);
 }
 
 .phone-link:hover {
-    color: var(--text-primary);
+    opacity: 0.8;
+}
+
+.copyright {
+    font-size: var(--font-size-sm);
+    color: white;
+    opacity: 0.8;
 }
 
 .social-icon.whatsapp {
