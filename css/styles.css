@@ -555,14 +555,73 @@ input, select, textarea {
     transform: translateX(-4px);
 }
 
-/* Social Widget */
-.social-widget {
-    background: transparent;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    border: none;
-    box-shadow: none;
-    padding: clamp(16px, 4vw, 20px);
+/* Contact & Social Section */
+.contact-social-section {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.whatsapp-btn {
+    width: 48px;
+    height: 48px;
+    background: #25D366;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.whatsapp-btn svg {
+    width: 26px;
+    height: 26px;
+    color: white;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.05);
+    background: #20bd5a;
+}
+
+.phone-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: all var(--transition-fast);
+    border: 1px solid var(--widget-border);
+}
+
+.phone-btn:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.phone-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.phone-number {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--text-primary);
+    direction: ltr;
 }
 
 .social-icons {
