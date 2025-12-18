@@ -555,48 +555,17 @@ input, select, textarea {
     transform: translateX(-4px);
 }
 
-/* Contact & Social Section */
-.contact-social-section {
-    margin-top: 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    align-items: center;
-}
-
-.phone-link {
-    font-size: var(--font-size-base);
-    font-weight: 600;
-    color: white;
-    text-decoration: none;
-    direction: ltr;
-    transition: opacity var(--transition-fast);
-}
-
-.phone-link:hover {
-    opacity: 0.8;
+/* Footer */
+.footer {
+    margin-top: 24px;
+    padding: 16px;
+    text-align: center;
 }
 
 .copyright {
     font-size: var(--font-size-sm);
     color: white;
-    opacity: 0.8;
-    text-align: center;
-    padding: 0 16px;
-}
-
-.social-icon.whatsapp {
-    background: #25D366;
-}
-
-.social-icon.whatsapp:hover {
-    background: #20bd5a;
-}
-
-.social-icons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
+    opacity: 0.9;
 }
 
 /* ==================== */
