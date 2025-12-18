@@ -378,7 +378,7 @@ input, select, textarea {
 .company-name {
     font-size: var(--font-size-lg);
     font-weight: 700;
-    color: var(--text-primary);
+    color: white;
     margin-bottom: 6px;
     line-height: 1.3;
 }
