@@ -69,12 +69,14 @@
 html {
     scroll-behavior: smooth;
     height: 100%;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #7ABF8A 0%, #50A2AA 33%, #5BA9A2 66%, #4399B4 100%) !important;
 }
 
 body {
     font-family: 'Cairo', sans-serif;
-    background: linear-gradient(180deg, #7ABF8A 0%, #50A2AA 33%, #5BA9A2 66%, #4399B4 100%);
-    background-attachment: fixed;
+    background: linear-gradient(180deg, #7ABF8A 0%, #50A2AA 33%, #5BA9A2 66%, #4399B4 100%) !important;
+    background-color: #7ABF8A !important;
     color: var(--text-primary);
     line-height: 1.7;
     min-height: 100vh;
@@ -296,6 +298,7 @@ input, select, textarea {
 /* ==================== */
 .main-content {
     min-height: 100vh;
+    background: transparent !important;
 }
 
 /* Pages */
@@ -310,12 +313,14 @@ input, select, textarea {
     display: block;
     opacity: 1;
     transform: translateY(0);
+    background: transparent !important;
 }
 
 .page-container {
     max-width: 800px;
     margin: 0 auto;
     padding: clamp(24px, 6vw, 48px) clamp(16px, 4vw, 24px);
+    background: transparent !important;
 }
 
 .page-header {
@@ -342,6 +347,7 @@ input, select, textarea {
     max-width: 700px;
     margin: 0 auto;
     padding: clamp(20px, 5vw, 32px) clamp(16px, 4vw, 20px);
+    background: transparent !important;
 }
 
 /* Hero Widget */
