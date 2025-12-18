@@ -581,6 +581,8 @@ input, select, textarea {
     font-size: var(--font-size-sm);
     color: white;
     opacity: 0.8;
+    text-align: center;
+    padding: 0 16px;
 }
 
 .social-icon.whatsapp {
