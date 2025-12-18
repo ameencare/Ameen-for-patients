@@ -252,7 +252,6 @@ function initReviewsCarousel() {
     });
     
     createDots();
-    startAutoSlide();
 }
 
 // Run initialization when DOM is ready
