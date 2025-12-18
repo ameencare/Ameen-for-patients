@@ -1086,6 +1086,95 @@ input, select, textarea {
     font-weight: 600;
 }
 
+/* Therapist Cards */
+.therapist-card {
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: clamp(20px, 5vw, 28px);
+    box-shadow: var(--widget-shadow);
+    text-align: center;
+    transition: all var(--transition-normal);
+}
+
+.therapist-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--widget-shadow-hover);
+}
+
+.therapist-photo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 16px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 3px solid var(--primary-color);
+    background: linear-gradient(135deg, rgba(62, 180, 137, 0.1), rgba(59, 159, 216, 0.1));
+}
+
+.therapist-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.therapist-name {
+    font-size: clamp(1.1rem, 4vw, 1.3rem);
+    font-weight: 700;
+    color: #2c5aa0;
+    margin-bottom: 8px;
+}
+
+.therapist-rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.rating-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 1rem;
+    letter-spacing: 2px;
+}
+
+.therapist-info {
+    text-align: right;
+}
+
+.therapist-info .info-row {
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    flex-wrap: wrap;
+}
+
+.therapist-info .info-row:last-child {
+    border-bottom: none;
+}
+
+.therapist-info .info-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.therapist-info .info-value {
+    font-size: var(--font-size-xs);
+    color: var(--text-secondary);
+}
+
+.therapist-card:nth-child(1) { animation: fadeInUp 0.5s ease 0.1s forwards; opacity: 0; }
+.therapist-card:nth-child(2) { animation: fadeInUp 0.5s ease 0.15s forwards; opacity: 0; }
+
 /* Info Widgets Row */
 .info-widgets {
     display: grid;
