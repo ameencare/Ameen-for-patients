@@ -1603,6 +1603,69 @@ input, select, textarea {
     box-shadow: var(--widget-shadow);
 }
 
+.assessment-info {
+    background: linear-gradient(135deg, rgba(62, 180, 137, 0.1) 0%, rgba(59, 159, 216, 0.1) 100%);
+    border: 1px solid rgba(62, 180, 137, 0.2);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.assessment-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.assessment-header svg {
+    width: 24px;
+    height: 24px;
+    color: #3EB489;
+}
+
+.assessment-header h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.assessment-desc {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.assessment-prices {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: var(--widget-bg);
+    border-radius: var(--radius-md);
+}
+
+.price-label {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.price-value {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    color: #3EB489;
+    direction: ltr;
+}
+
 .calc-step {
     margin-bottom: 24px;
     padding-bottom: 24px;
@@ -1620,18 +1683,10 @@ input, select, textarea {
     margin-bottom: 12px;
 }
 
-.step-number {
-    width: 32px;
-    height: 32px;
-    background: var(--brand-gradient);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: var(--font-size-sm);
-    font-weight: 700;
-    color: white;
-    flex-shrink: 0;
+.step-header svg {
+    width: 24px;
+    height: 24px;
+    color: #3B9FD8;
 }
 
 .step-header h3 {

@@ -578,38 +578,38 @@
                 </div>
                 
                 <div class="calculator-card">
-                    <div class="calc-step">
-                        <div class="step-header">
-                            <span class="step-number">1</span>
-                            <h3>جلسة التقييم الأولية</h3>
+                    <div class="assessment-info">
+                        <div class="assessment-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 11l3 3L22 4"/>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                            </svg>
+                            <h3>جلسة التقييم والعلاج</h3>
                         </div>
-                        <p class="step-desc">تبدأ الخطة العلاجية بجلسة تقييم منزلية + جلسة علاجية</p>
-                        <div class="form-group">
-                            <label>مستوى خبرة الأخصائي</label>
-                            <div class="radio-group">
-                                <label class="radio-option">
-                                    <input type="radio" name="initial-level" value="mid" checked>
-                                    <span class="radio-label">أخصائي متوسط الخبرة</span>
-                                    <span class="radio-price">300 ريال</span>
-                                </label>
-                                <label class="radio-option">
-                                    <input type="radio" name="initial-level" value="senior">
-                                    <span class="radio-label">أخصائي أول</span>
-                                    <span class="radio-price">400 ريال</span>
-                                </label>
-                                <label class="radio-option">
-                                    <input type="radio" name="initial-level" value="expert">
-                                    <span class="radio-label">أخصائي خبير</span>
-                                    <span class="radio-price">500 ريال</span>
-                                </label>
+                        <p class="assessment-desc">تبدأ الخطة العلاجية بجلسة تقييم منزلية + جلسة علاجية</p>
+                        <div class="assessment-prices">
+                            <div class="price-item">
+                                <span class="price-label">أخصائي متوسط الخبرة</span>
+                                <span class="price-value">300 ريال</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="price-label">أخصائي أول</span>
+                                <span class="price-value">400 ريال</span>
+                            </div>
+                            <div class="price-item">
+                                <span class="price-label">أخصائي خبير</span>
+                                <span class="price-value">500 ريال</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="calc-step">
                         <div class="step-header">
-                            <span class="step-number">2</span>
-                            <h3>جلسات الخطة العلاجية</h3>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                                <line x1="8" y1="6" x2="16" y2="6"/>
+                            </svg>
+                            <h3>احسب خطتك العلاجية</h3>
                         </div>
                         <div class="form-group">
                             <label>مستوى خبرة الأخصائي</label>
@@ -668,20 +668,12 @@
                                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
                                 <polyline points="22 4 12 14.01 9 11.01"/>
                             </svg>
-                            <h3>التكلفة التقديرية</h3>
+                            <h3>التكلفة التقديرية للخطة العلاجية</h3>
                         </div>
                         <div class="result-breakdown">
-                            <div class="result-row">
-                                <span>جلسة التقييم الأولية</span>
-                                <span id="initial-cost">300 ريال</span>
-                            </div>
-                            <div class="result-row">
-                                <span>جلسات العلاج (<span id="session-count-display">4</span> جلسات)</span>
-                                <span id="sessions-cost">1,000 ريال</span>
-                            </div>
                             <div class="result-row total">
-                                <span>الإجمالي</span>
-                                <span id="total-cost">1,300 ريال</span>
+                                <span>جلسات العلاج (<span id="session-count-display">4</span> جلسات)</span>
+                                <span id="total-cost">1,000 ريال</span>
                             </div>
                         </div>
                         <p class="disclaimer">هذه تكلفة تقديرية أولية. قد تختلف الخطة العلاجية النهائية والأسعار بناءً على التقييم السريري للأخصائي.</p>

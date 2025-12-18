@@ -276,26 +276,20 @@ function adjustSessions(delta) {
  * Calculate treatment plan cost
  */
 function calculateCost() {
-    const initialPrices = { mid: 300, senior: 400, expert: 500 };
     const sessionPrices = {
         mid: { 40: 250, 60: 300 },
         senior: { 40: 300, 60: 400 },
         expert: { 40: 400, 60: 500 }
     };
     
-    const initialLevel = document.querySelector('input[name="initial-level"]:checked')?.value || 'mid';
     const sessionLevel = document.querySelector('input[name="session-level"]:checked')?.value || 'mid';
     const duration = document.querySelector('input[name="duration"]:checked')?.value || '40';
     const sessionCount = parseInt(document.getElementById('session-count')?.value) || 4;
     
-    const initialCost = initialPrices[initialLevel];
     const sessionPrice = sessionPrices[sessionLevel][duration];
-    const sessionsCost = sessionPrice * sessionCount;
-    const totalCost = initialCost + sessionsCost;
+    const totalCost = sessionPrice * sessionCount;
     
-    document.getElementById('initial-cost').textContent = initialCost.toLocaleString('ar-SA') + ' ريال';
     document.getElementById('session-count-display').textContent = sessionCount;
-    document.getElementById('sessions-cost').textContent = sessionsCost.toLocaleString('ar-SA') + ' ريال';
     document.getElementById('total-cost').textContent = totalCost.toLocaleString('ar-SA') + ' ريال';
     
     const resultDiv = document.getElementById('calc-result');
