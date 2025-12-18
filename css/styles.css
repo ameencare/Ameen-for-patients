@@ -68,20 +68,19 @@
 
 html {
     scroll-behavior: smooth;
+    background: transparent;
 }
 
 body {
     font-family: 'Cairo', sans-serif;
-    background: linear-gradient(180deg, #7ABF8A 0%, #50A2AA 33%, #5BA9A2 66%, #4399B4 100%);
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-    min-height: 100vh;
+    background: transparent;
     color: var(--text-primary);
     line-height: 1.7;
     direction: rtl;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    position: relative;
+    margin: 0;
+    padding: 0;
 }
 
 /* Animated background blobs */
@@ -295,7 +294,9 @@ input, select, textarea {
 /* ==================== */
 .main-content {
     min-height: 100vh;
-    background: transparent !important;
+    background: linear-gradient(180deg, #7ABF8A 0%, #50A2AA 33%, #5BA9A2 66%, #4399B4 100%);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
 }
 
 /* Pages */
