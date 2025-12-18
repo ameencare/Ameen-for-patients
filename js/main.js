@@ -255,5 +255,53 @@ function initReviewsCarousel() {
     startAutoSlide();
 }
 
+// ==========================================
+// Cost Calculator Functions
+// ==========================================
+
+/**
+ * Adjust session count
+ * @param {number} delta - Amount to add/subtract
+ */
+function adjustSessions(delta) {
+    const input = document.getElementById('session-count');
+    if (!input) return;
+    
+    let value = parseInt(input.value) || 1;
+    value = Math.max(1, Math.min(50, value + delta));
+    input.value = value;
+}
+
+/**
+ * Calculate treatment plan cost
+ */
+function calculateCost() {
+    const initialPrices = { mid: 300, senior: 400, expert: 500 };
+    const sessionPrices = {
+        mid: { 40: 250, 60: 300 },
+        senior: { 40: 300, 60: 400 },
+        expert: { 40: 400, 60: 500 }
+    };
+    
+    const initialLevel = document.querySelector('input[name="initial-level"]:checked')?.value || 'mid';
+    const sessionLevel = document.querySelector('input[name="session-level"]:checked')?.value || 'mid';
+    const duration = document.querySelector('input[name="duration"]:checked')?.value || '40';
+    const sessionCount = parseInt(document.getElementById('session-count')?.value) || 4;
+    
+    const initialCost = initialPrices[initialLevel];
+    const sessionPrice = sessionPrices[sessionLevel][duration];
+    const sessionsCost = sessionPrice * sessionCount;
+    const totalCost = initialCost + sessionsCost;
+    
+    document.getElementById('initial-cost').textContent = initialCost.toLocaleString('ar-SA') + ' ريال';
+    document.getElementById('session-count-display').textContent = sessionCount;
+    document.getElementById('sessions-cost').textContent = sessionsCost.toLocaleString('ar-SA') + ' ريال';
+    document.getElementById('total-cost').textContent = totalCost.toLocaleString('ar-SA') + ' ريال';
+    
+    const resultDiv = document.getElementById('calc-result');
+    resultDiv.classList.remove('hidden');
+    resultDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
 // Run initialization when DOM is ready
 document.addEventListener('DOMContentLoaded', init);

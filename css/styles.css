@@ -1593,6 +1593,325 @@ input, select, textarea {
 }
 
 /* ==================== */
+/* Calculator Page */
+/* ==================== */
+.calculator-card {
+    background: var(--widget-bg);
+    border: 1px solid var(--widget-border);
+    border-radius: var(--radius-xl);
+    padding: clamp(20px, 5vw, 28px);
+    box-shadow: var(--widget-shadow);
+}
+
+.calc-step {
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--widget-border);
+}
+
+.calc-step:last-of-type {
+    margin-bottom: 20px;
+}
+
+.step-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.step-number {
+    width: 32px;
+    height: 32px;
+    background: var(--brand-gradient);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+}
+
+.step-header h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.step-desc {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.radio-group.horizontal {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: var(--bg-secondary);
+    border: 2px solid transparent;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.radio-option:hover {
+    background: var(--bg-tertiary);
+}
+
+.radio-option:has(input:checked) {
+    border-color: #3EB489;
+    background: rgba(62, 180, 137, 0.08);
+}
+
+.radio-option input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #3EB489;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.radio-label {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--text-primary);
+    flex: 1;
+}
+
+.radio-price {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: #3EB489;
+    direction: ltr;
+}
+
+.radio-group.horizontal .radio-option {
+    flex: 1;
+    min-width: 120px;
+    justify-content: center;
+}
+
+.radio-group.horizontal .radio-label {
+    flex: none;
+}
+
+.number-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 180px;
+}
+
+.number-btn {
+    width: 44px;
+    height: 44px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--widget-border);
+    border-radius: var(--radius-md);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.number-btn:hover {
+    background: var(--bg-tertiary);
+}
+
+.number-btn:active {
+    transform: scale(0.95);
+}
+
+.number-input-wrapper input[type="number"] {
+    width: 60px;
+    height: 44px;
+    text-align: center;
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+    color: var(--text-primary);
+    background: var(--widget-bg);
+    border: 1px solid var(--widget-border);
+    border-radius: var(--radius-md);
+    -moz-appearance: textfield;
+}
+
+.number-input-wrapper input[type="number"]::-webkit-outer-spin-button,
+.number-input-wrapper input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.calculate-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 24px;
+    background: var(--brand-gradient);
+    border: none;
+    border-radius: var(--radius-lg);
+    font-family: 'Cairo', sans-serif;
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.calculate-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.calculate-btn:active {
+    transform: scale(0.98);
+}
+
+.calculate-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.calc-result {
+    margin-top: 24px;
+    padding: 20px;
+    background: rgba(62, 180, 137, 0.08);
+    border: 1px solid rgba(62, 180, 137, 0.3);
+    border-radius: var(--radius-lg);
+    animation: fadeInUp 0.4s ease forwards;
+}
+
+.result-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.result-header svg {
+    width: 28px;
+    height: 28px;
+    color: #3EB489;
+}
+
+.result-header h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: #3EB489;
+    margin: 0;
+}
+
+.result-breakdown {
+    background: var(--widget-bg);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--widget-border);
+}
+
+.result-row:last-child {
+    border-bottom: none;
+}
+
+.result-row span:first-child {
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+}
+
+.result-row span:last-child {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--text-primary);
+    direction: ltr;
+}
+
+.result-row.total {
+    margin-top: 8px;
+    padding-top: 16px;
+    border-top: 2px solid var(--widget-border);
+    border-bottom: none;
+}
+
+.result-row.total span:first-child {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.result-row.total span:last-child {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: #3EB489;
+}
+
+.disclaimer {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: rgba(255, 193, 7, 0.1);
+    border-radius: var(--radius-md);
+    border-right: 3px solid #ffc107;
+}
+
+.whatsapp-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 20px;
+    background: #25D366;
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    transition: all var(--transition-fast);
+}
+
+.whatsapp-cta:hover {
+    background: #20bd5a;
+    transform: translateY(-2px);
+}
+
+.whatsapp-cta svg {
+    width: 22px;
+    height: 22px;
+}
+
+/* ==================== */
 /* Utility Classes */
 /* ==================== */
 .hidden {
