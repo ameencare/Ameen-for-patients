@@ -131,28 +131,32 @@
                                     <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
                                 </svg>
                             </div>
-                            <span class="widget-badge">6 مختصين</span>
+                            <span class="widget-badge">50+ أخصائي وأخصائية </span>
                         </div>
-                        <h3 class="widget-title">المختصين</h3>
-                        <p class="widget-desc">فريق طبي متخصص في خدمتكم</p>
+                        <h3 class="widget-title">الفريق الطبي</h3>
+                        <p class="widget-desc">نخبة من الأخصائيين السعوديين</p>
                         <span class="widget-arrow">←</span>
                     </a>
 
-                    <!-- Booking Widget -->
-                    <a href="https://booking.ameen.care/enquire" class="widget">
+                    <!-- Calculator Widget -->
+                    <a href="#" class="widget" data-page="calculator">
                         <div class="widget-header">
                             <div class="widget-icon blue">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-                                    <line x1="16" y1="2" x2="16" y2="6"/>
-                                    <line x1="8" y1="2" x2="8" y2="6"/>
-                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                    <rect x="4" y="2" width="16" height="20" rx="2"/>
+                                    <line x1="8" y1="6" x2="16" y2="6"/>
+                                    <line x1="8" y1="10" x2="10" y2="10"/>
+                                    <line x1="14" y1="10" x2="16" y2="10"/>
+                                    <line x1="8" y1="14" x2="10" y2="14"/>
+                                    <line x1="14" y1="14" x2="16" y2="14"/>
+                                    <line x1="8" y1="18" x2="10" y2="18"/>
+                                    <line x1="14" y1="18" x2="16" y2="18"/>
                                 </svg>
                             </div>
-                            <span class="widget-badge">احجز الآن</span>
+                            <span class="widget-badge">احسب التكلفة</span>
                         </div>
-                        <h3 class="widget-title">احجز خدمتك</h3>
-                        <p class="widget-desc">احجز موعدك بسهولة وسرعة</p>
+                        <h3 class="widget-title">حاسبة التكلفة</h3>
+                        <p class="widget-desc">احسب تكلفة خطتك العلاجية</p>
                         <span class="widget-arrow">←</span>
                     </a>
                 </div>
@@ -558,6 +562,141 @@
         </section>
 
         <!-- ==================== -->
+        <!-- Calculator Page -->
+        <!-- ==================== -->
+        <section id="calculator" class="page">
+            <div class="page-container">
+                <button class="back-btn" data-page="home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l7-7-7-7"/>
+                    </svg>
+                    العودة
+                </button>
+                <div class="page-header">
+                    <h2>حاسبة تكلفة الخطة العلاجية</h2>
+                    <p>احسب التكلفة التقديرية لخطتك العلاجية (العلاج الطبيعي والعلاج الوظيفي)</p>
+                </div>
+                
+                <div class="calculator-card">
+                    <div class="calc-step">
+                        <div class="step-header">
+                            <span class="step-number">1</span>
+                            <h3>جلسة التقييم الأولية</h3>
+                        </div>
+                        <p class="step-desc">تبدأ الخطة العلاجية بجلسة تقييم منزلية + جلسة علاجية</p>
+                        <div class="form-group">
+                            <label>مستوى خبرة الأخصائي</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="initial-level" value="mid" checked>
+                                    <span class="radio-label">أخصائي متوسط الخبرة</span>
+                                    <span class="radio-price">300 ريال</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="initial-level" value="senior">
+                                    <span class="radio-label">أخصائي أول</span>
+                                    <span class="radio-price">400 ريال</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="initial-level" value="expert">
+                                    <span class="radio-label">أخصائي خبير</span>
+                                    <span class="radio-price">500 ريال</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calc-step">
+                        <div class="step-header">
+                            <span class="step-number">2</span>
+                            <h3>جلسات الخطة العلاجية</h3>
+                        </div>
+                        <div class="form-group">
+                            <label>مستوى خبرة الأخصائي</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="session-level" value="mid" checked>
+                                    <span class="radio-label">أخصائي متوسط الخبرة</span>
+                                    <span class="radio-price">250-300 ريال</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="session-level" value="senior">
+                                    <span class="radio-label">أخصائي أول</span>
+                                    <span class="radio-price">300-400 ريال</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="session-level" value="expert">
+                                    <span class="radio-label">أخصائي خبير</span>
+                                    <span class="radio-price">400-500 ريال</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>مدة الجلسة</label>
+                            <div class="radio-group horizontal">
+                                <label class="radio-option">
+                                    <input type="radio" name="duration" value="40" checked>
+                                    <span class="radio-label">40 دقيقة</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="duration" value="60">
+                                    <span class="radio-label">60 دقيقة</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="session-count">عدد الجلسات</label>
+                            <div class="number-input-wrapper">
+                                <button type="button" class="number-btn minus" onclick="adjustSessions(-1)">-</button>
+                                <input type="number" id="session-count" value="4" min="1" max="50">
+                                <button type="button" class="number-btn plus" onclick="adjustSessions(1)">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" class="calculate-btn" onclick="calculateCost()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="4" y="2" width="16" height="20" rx="2"/>
+                            <line x1="8" y1="6" x2="16" y2="6"/>
+                        </svg>
+                        احسب التكلفة
+                    </button>
+
+                    <div id="calc-result" class="calc-result hidden">
+                        <div class="result-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <h3>التكلفة التقديرية</h3>
+                        </div>
+                        <div class="result-breakdown">
+                            <div class="result-row">
+                                <span>جلسة التقييم الأولية</span>
+                                <span id="initial-cost">300 ريال</span>
+                            </div>
+                            <div class="result-row">
+                                <span>جلسات العلاج (<span id="session-count-display">4</span> جلسات)</span>
+                                <span id="sessions-cost">1,000 ريال</span>
+                            </div>
+                            <div class="result-row total">
+                                <span>الإجمالي</span>
+                                <span id="total-cost">1,300 ريال</span>
+                            </div>
+                        </div>
+                        <p class="disclaimer">هذه تكلفة تقديرية أولية. قد تختلف الخطة العلاجية النهائية والأسعار بناءً على التقييم السريري للأخصائي.</p>
+                        <a href="https://api.whatsapp.com/send/?phone=966920034027&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%A3%D9%85%D9%8A%D9%86%2C+%D8%A3%D8%B1%D8%BA%D8%A8+%D8%A8%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%AE%D8%B7%D8%AA%D9%8A+%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%D9%8A%D8%A9&type=phone_number&app_absent=0" class="whatsapp-cta">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            تواصل معنا لتأكيد خطتك العلاجية
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== -->
         <!-- Specialists Page -->
         <!-- ==================== -->
         <section id="specialists" class="page">
@@ -637,7 +776,7 @@
     <!-- Footer -->
     <!-- ==================== -->
     <footer class="footer">
-        <p>© 2024 أمين للرعاية الصحية المنزلية. جميع الحقوق محفوظة.</p>
+        <p></p>
     </footer>
 
     <script src="js/main.js"></script>

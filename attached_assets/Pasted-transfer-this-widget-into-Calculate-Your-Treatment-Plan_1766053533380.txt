@@ -1,0 +1,91 @@
+transfer this widget into:
+
+"Calculate Your Treatment Plan Cost"
+
+Purpose:
+This widget provides a preliminary (non-binding) cost estimation for
+Physiotherapy and Occupational Therapy treatment plans only.
+
+--------------------------------------------------
+WIDGET FUNCTIONALITY
+--------------------------------------------------
+
+1. Services Scope:
+- Physiotherapy
+- Occupational Therapy
+(No other services included)
+
+2. Step 1: Initial Assessment Session
+- The treatment plan always starts with an initial home assessment + treatment session.
+- User must select the specialist experience level:
+
+Experience Level Options:
+- Mid-level Specialist
+- Senior Specialist
+- Expert Specialist
+
+Initial Session Prices:
+- Mid-level Specialist: 300 SAR
+- Senior Specialist: 400 SAR
+- Expert Specialist: 500 SAR
+
+3. Step 2: Treatment Plan Sessions
+After the assessment, the user selects:
+- Specialist experience level (same options)
+- Session duration:
+  - 40 minutes
+  - 60 minutes
+- Number of sessions (Number input)
+
+Session Price Ranges (based on experience and duration):
+
+Mid-level Specialist:
+- 40–60 minutes: 250–300 SAR per session
+
+Senior Specialist:
+- 40–60 minutes: 300–400 SAR per session
+
+Expert Specialist:
+- 40–60 minutes: 400–500 SAR per session
+
+The system should:
+- Automatically assign a price based on selected duration
+  (lower value for 40 minutes, higher value for 60 minutes).
+
+4. Cost Calculation Logic:
+- Total Cost =
+  Initial Assessment Price +
+  (Session Price × Number of Sessions)
+
+5. Output:
+When clicking "Calculate Cost":
+- Display:
+  - Initial assessment cost
+  - Treatment sessions cost
+  - Total estimated cost
+- Show the result instantly without page reload.
+
+6. Disclaimer (mandatory):
+Display the following text clearly below the result:
+
+"This is a preliminary cost estimate. The final treatment plan and pricing
+may vary based on the specialist’s clinical assessment."
+
+--------------------------------------------------
+DESIGN REQUIREMENTS
+--------------------------------------------------
+
+- Match the existing website UI style.
+- Clean, modern card layout.
+- Mobile responsive.
+- Rounded corners, soft shadow.
+- Clear typography and spacing.
+- Do NOT store user data (calculation only).
+
+--------------------------------------------------
+OPTIONAL UX IMPROVEMENT
+--------------------------------------------------
+
+After showing the result, display a CTA button:
+"Contact Us to Confirm Your Treatment Plan"
+(Linked to WhatsApp).
