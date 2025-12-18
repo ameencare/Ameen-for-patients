@@ -21,6 +21,7 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 - **Home Page**: Bento-style widget dashboard with hero widget, services grid, navigation widgets, social icons, and info widgets
 - **Services Section**: 7 clickable service cards (العلاج الطبيعي، العلاج الوظيفي، علاج النطق والبلع، التغذية العلاجية، زيارة الطبيب، التمريض، المرافق الصحي)
 - **Service Detail Pages**: Individual pages for each service with full Arabic content, pricing, and booking CTA
+- **Cost Calculator**: Treatment plan cost estimator for Physiotherapy and Occupational Therapy with step-by-step form, experience level selection, session duration/count, and instant calculation
 - **Specialists Page**: Grid of specialist cards with names and specialties
 - **Booking Page**: Complete booking form with service selection
 
@@ -41,6 +42,7 @@ python server.py
 ```
 
 ## Recent Changes
+- December 2024: Added treatment plan cost calculator with pricing for initial assessment and therapy sessions
 - December 2024: Added customer reviews carousel with swipe/touch support, auto-slide, and dot navigation
 - December 2024: Added external booking integration - all booking buttons link to booking.ameen.care/enquire
 - December 2024: Added free consultation button for 4 services (Physiotherapy, Occupational, Speech, Nutrition) linking to Airtable form
