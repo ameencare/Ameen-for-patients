@@ -609,7 +609,8 @@ input, select, textarea {
 .reviews-section {
     margin-top: 16px;
     width: 100%;
-    background: white;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
     border-radius: var(--radius-xl);
     padding: 20px;
 }
@@ -617,7 +618,8 @@ input, select, textarea {
 .reviews-title {
     font-size: var(--font-size-lg);
     font-weight: 700;
-    color: var(--text-primary);
+    color: white;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
     text-align: center;
     margin-bottom: 16px;
 }
@@ -730,18 +732,19 @@ input, select, textarea {
 /* Services Widget */
 /* ==================== */
 .services-widget {
-    background: var(--widget-bg);
-    border: 1px solid var(--widget-border);
+    background: transparent;
+    border: none;
     border-radius: var(--radius-xl);
     padding: clamp(16px, 4vw, 24px);
     margin-bottom: clamp(12px, 3vw, 16px);
-    box-shadow: var(--widget-shadow);
+    box-shadow: none;
 }
 
 .services-title {
     font-size: var(--font-size-lg);
     font-weight: 700;
-    color: var(--text-primary);
+    color: white;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
     text-align: center;
     margin-bottom: clamp(12px, 3vw, 16px);
 }
