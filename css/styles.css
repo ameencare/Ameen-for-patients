@@ -651,14 +651,15 @@ input, select, textarea {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 280px;
+    min-height: 200px;
 }
 
 .review-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+    max-width: 100%;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
     border-radius: var(--radius-lg);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -696,13 +697,16 @@ input, select, textarea {
     .review-card {
         flex: 0 0 50%;
         min-width: 50%;
-        height: 320px;
+    }
+    
+    .review-card img {
+        max-height: 450px;
     }
 }
 
 @media (min-width: 768px) {
-    .review-card {
-        height: 360px;
+    .review-card img {
+        max-height: 500px;
     }
 }
 
