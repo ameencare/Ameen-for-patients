@@ -568,8 +568,62 @@ input, select, textarea {
     margin-top: 16px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 16px;
     align-items: center;
+    padding: 24px 16px;
+}
+
+.contact-title {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+.contact-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.contact-action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-lg);
+    color: white;
+    text-decoration: none;
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.contact-action-btn svg {
+    width: 32px;
+    height: 32px;
+}
+
+.contact-action-btn.whatsapp {
+    background: #25D366;
+}
+
+.contact-action-btn.whatsapp:hover {
+    background: #20bd5a;
+    transform: translateY(-2px);
+}
+
+.contact-action-btn.phone {
+    background: var(--primary-color);
+}
+
+.contact-action-btn.phone:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
 }
 
 .phone-link {
@@ -591,6 +645,7 @@ input, select, textarea {
     opacity: 0.8;
     text-align: center;
     padding: 0 16px;
+    margin-top: 8px;
 }
 
 .social-icon.whatsapp {
