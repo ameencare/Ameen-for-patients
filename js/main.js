@@ -121,6 +121,7 @@ function initEventListeners() {
 function init() {
     initEventListeners();
     initReviewsCarousel();
+    initAudioPlayers();
 }
 
 // ==========================================
@@ -295,6 +296,87 @@ function calculateCost() {
     const resultDiv = document.getElementById('calc-result');
     resultDiv.classList.remove('hidden');
     resultDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+// ==========================================
+// Audio Player Functions
+// ==========================================
+
+let currentAudio = null;
+let currentPlayBtn = null;
+
+function initAudioPlayers() {
+    const audioPlayBtns = document.querySelectorAll('.audio-play-btn');
+    
+    audioPlayBtns.forEach(btn => {
+        const audioSrc = btn.dataset.audio;
+        const container = btn.closest('.audio-player-container');
+        const progressBar = container.querySelector('.audio-progress-bar');
+        const progressFill = container.querySelector('.audio-progress-fill');
+        const currentTimeEl = container.querySelector('.audio-current');
+        const durationEl = container.querySelector('.audio-duration');
+        const playIcon = btn.querySelector('.play-icon');
+        const pauseIcon = btn.querySelector('.pause-icon');
+        
+        const audio = new Audio(audioSrc);
+        audio.preload = 'metadata';
+        
+        audio.addEventListener('loadedmetadata', () => {
+            durationEl.textContent = formatTime(audio.duration);
+        });
+        
+        audio.addEventListener('timeupdate', () => {
+            const progress = (audio.currentTime / audio.duration) * 100;
+            progressFill.style.width = progress + '%';
+            currentTimeEl.textContent = formatTime(audio.currentTime);
+        });
+        
+        audio.addEventListener('ended', () => {
+            playIcon.style.display = 'block';
+            pauseIcon.style.display = 'none';
+            progressFill.style.width = '0%';
+            currentTimeEl.textContent = '0:00';
+            currentAudio = null;
+            currentPlayBtn = null;
+        });
+        
+        btn.addEventListener('click', () => {
+            if (currentAudio && currentAudio !== audio) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+                const prevPlayIcon = currentPlayBtn.querySelector('.play-icon');
+                const prevPauseIcon = currentPlayBtn.querySelector('.pause-icon');
+                prevPlayIcon.style.display = 'block';
+                prevPauseIcon.style.display = 'none';
+            }
+            
+            if (audio.paused) {
+                audio.play();
+                playIcon.style.display = 'none';
+                pauseIcon.style.display = 'block';
+                currentAudio = audio;
+                currentPlayBtn = btn;
+            } else {
+                audio.pause();
+                playIcon.style.display = 'block';
+                pauseIcon.style.display = 'none';
+            }
+        });
+        
+        progressBar.addEventListener('click', (e) => {
+            const rect = progressBar.getBoundingClientRect();
+            const clickX = e.clientX - rect.left;
+            const percent = clickX / rect.width;
+            audio.currentTime = percent * audio.duration;
+        });
+    });
+}
+
+function formatTime(seconds) {
+    if (isNaN(seconds)) return '0:00';
+    const mins = Math.floor(seconds / 60);
+    const secs = Math.floor(seconds % 60);
+    return mins + ':' + (secs < 10 ? '0' : '') + secs;
 }
 
 // Run initialization when DOM is ready
