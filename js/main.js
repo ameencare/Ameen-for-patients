@@ -122,6 +122,7 @@ function init() {
     initEventListeners();
     initReviewsCarousel();
     initAudioPlayers();
+    initLanguageToggle();
 }
 
 // ==========================================
@@ -377,6 +378,136 @@ function formatTime(seconds) {
     const mins = Math.floor(seconds / 60);
     const secs = Math.floor(seconds % 60);
     return mins + ':' + (secs < 10 ? '0' : '') + secs;
+}
+
+// ==========================================
+// Language Toggle Functions
+// ==========================================
+
+const translations = {
+    ar: {
+        companyName: 'رعـاية أميـن',
+        companyDesc: 'شركة سعودية متخصصة في تقديم خدمات الرعاية الطبية المنزلية',
+        statusPill: 'متواجدون لخدمتك',
+        servicesTitle: 'خدماتنا',
+        physiotherapy: 'العلاج الطبيعي',
+        occupational: 'العلاج الوظيفي',
+        speech: 'علاج النطق والبلع',
+        nutrition: 'التغذية العلاجية',
+        doctor: 'زيارة الطبيب',
+        nursing: 'التمريض',
+        companion: 'المرافق الصحي',
+        specialistsBadge: '50+ أخصائي وأخصائية',
+        specialistsTitle: 'الفريق الطبي',
+        specialistsDesc: 'نخبة من الأخصائيين السعوديين',
+        calculatorBadge: 'احسب التكلفة',
+        calculatorTitle: 'حاسبة التكلفة',
+        calculatorDesc: 'احسب تكلفة خطتك العلاجية',
+        reviewsTitle: 'آراء عملائنا',
+        contactTitle: 'تواصل معنا',
+        audioReviewTitle: 'اسمع رأي عميلنا'
+    },
+    en: {
+        companyName: 'Ameen Care',
+        companyDesc: 'A Saudi company specialized in providing home medical care services',
+        statusPill: 'Available to serve you',
+        servicesTitle: 'Our Services',
+        physiotherapy: 'Physiotherapy',
+        occupational: 'Occupational Therapy',
+        speech: 'Speech & Swallowing',
+        nutrition: 'Clinical Nutrition',
+        doctor: 'Doctor Visit',
+        nursing: 'Nursing',
+        companion: 'Health Companion',
+        specialistsBadge: '50+ Specialists',
+        specialistsTitle: 'Medical Team',
+        specialistsDesc: 'Elite Saudi specialists',
+        calculatorBadge: 'Calculate Cost',
+        calculatorTitle: 'Cost Calculator',
+        calculatorDesc: 'Calculate your treatment plan cost',
+        reviewsTitle: 'Customer Reviews',
+        contactTitle: 'Contact Us',
+        audioReviewTitle: 'Listen to our customer'
+    }
+};
+
+let currentLang = 'ar';
+
+function initLanguageToggle() {
+    const langBtn = document.getElementById('langToggle');
+    if (!langBtn) return;
+    
+    langBtn.addEventListener('click', () => {
+        currentLang = currentLang === 'ar' ? 'en' : 'ar';
+        updateLanguage();
+    });
+}
+
+function updateLanguage() {
+    const langBtn = document.getElementById('langToggle');
+    const langText = langBtn?.querySelector('.lang-text');
+    const html = document.documentElement;
+    const t = translations[currentLang];
+    
+    if (langText) {
+        langText.textContent = currentLang === 'ar' ? 'EN' : 'AR';
+    }
+    
+    html.setAttribute('lang', currentLang);
+    html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+    
+    const companyName = document.querySelector('.company-name');
+    const companyDesc = document.querySelector('.company-description');
+    const statusPill = document.querySelector('.status-pill.prominent');
+    const servicesTitle = document.querySelector('.services-title');
+    const reviewsTitle = document.querySelector('.reviews-title');
+    const contactTitle = document.querySelector('.contact-title');
+    
+    if (companyName) companyName.textContent = t.companyName;
+    if (companyDesc) companyDesc.textContent = t.companyDesc;
+    if (statusPill) {
+        const dot = statusPill.querySelector('.status-dot');
+        statusPill.innerHTML = '';
+        if (dot) statusPill.appendChild(dot);
+        statusPill.appendChild(document.createTextNode(t.statusPill));
+    }
+    if (servicesTitle) servicesTitle.textContent = t.servicesTitle;
+    if (reviewsTitle) reviewsTitle.textContent = t.reviewsTitle;
+    if (contactTitle) contactTitle.textContent = t.contactTitle;
+    
+    const serviceCards = document.querySelectorAll('.service-card');
+    const serviceKeys = ['physiotherapy', 'occupational', 'speech', 'nutrition', 'doctor', 'nursing', 'companion'];
+    serviceCards.forEach((card, index) => {
+        const name = card.querySelector('.service-name');
+        if (name && serviceKeys[index]) {
+            name.textContent = t[serviceKeys[index]];
+        }
+    });
+    
+    const specialistsWidget = document.querySelector('.widget[data-page="specialists"]');
+    if (specialistsWidget) {
+        const badge = specialistsWidget.querySelector('.widget-badge');
+        const title = specialistsWidget.querySelector('.widget-title');
+        const desc = specialistsWidget.querySelector('.widget-desc');
+        if (badge) badge.textContent = t.specialistsBadge;
+        if (title) title.textContent = t.specialistsTitle;
+        if (desc) desc.textContent = t.specialistsDesc;
+    }
+    
+    const calculatorWidget = document.querySelector('.widget[data-page="calculator"]');
+    if (calculatorWidget) {
+        const badge = calculatorWidget.querySelector('.widget-badge');
+        const title = calculatorWidget.querySelector('.widget-title');
+        const desc = calculatorWidget.querySelector('.widget-desc');
+        if (badge) badge.textContent = t.calculatorBadge;
+        if (title) title.textContent = t.calculatorTitle;
+        if (desc) desc.textContent = t.calculatorDesc;
+    }
+    
+    const audioTitles = document.querySelectorAll('.audio-review-title');
+    audioTitles.forEach(title => {
+        title.textContent = t.audioReviewTitle;
+    });
 }
 
 // Run initialization when DOM is ready
