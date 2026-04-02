@@ -41,6 +41,19 @@ The application runs on a simple Python HTTP server on port 5000.
 python server.py
 ```
 
+## Lovable (React) App Integration
+A second React/TypeScript app (restore-hope-rtl) is merged under `/lovable/`.
+
+- Source: `lovable/` (Vite + React + Tailwind + shadcn/ui)
+- Build output: `lovable-dist/` (static files served by server.py)
+- Accessible at: `/lovable/`
+- Back-link to main site is in `lovable/src/components/Navbar.tsx`
+
+### To rebuild after changes:
+```bash
+cd lovable && npm run build
+```
+
 ## Recent Changes
 - December 2024: Added 8 new therapists to specialists page (total 10 therapists with styled cards matching reference design)
 - December 2024: Styled specialist cards with teal decorative corners, Ameen logo, photo frames with green accents

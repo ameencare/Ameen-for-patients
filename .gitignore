@@ -25,3 +25,7 @@ venv/
 ENV/
 .DS_Store
 Thumbs.db
+
+# Lovable React app
+lovable/node_modules/
+lovable-dist/
