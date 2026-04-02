@@ -1173,6 +1173,115 @@ input, select, textarea {
     gap: 10px;
 }
 
+.rehab-hero-widget {
+    display: block;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #1a3a5c 0%, #2b6cb0 50%, #3EB489 100%);
+    border-radius: var(--radius-xl);
+    padding: 24px 20px;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 24px rgba(43, 108, 176, 0.35);
+}
+
+.rehab-hero-widget::before {
+    content: '';
+    position: absolute;
+    top: -40px;
+    left: -40px;
+    width: 160px;
+    height: 160px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 50%;
+}
+
+.rehab-hero-widget::after {
+    content: '';
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    width: 120px;
+    height: 120px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+}
+
+.rehab-hero-widget:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(43, 108, 176, 0.5);
+}
+
+.rehab-hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+}
+
+.rehab-hero-body {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.rehab-hero-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rehab-hero-icon svg {
+    width: 28px;
+    height: 28px;
+    color: white;
+}
+
+.rehab-hero-text h3 {
+    font-size: clamp(1rem, 4vw, 1.2rem);
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: white;
+    line-height: 1.4;
+}
+
+.rehab-hero-text p {
+    font-size: clamp(0.8rem, 3vw, 0.9rem);
+    color: rgba(255,255,255,0.82);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.rehab-hero-arrow {
+    display: block;
+    text-align: left;
+    font-size: 1.3rem;
+    color: rgba(255,255,255,0.7);
+    position: relative;
+    z-index: 1;
+    transition: transform 0.2s;
+}
+
+.rehab-hero-widget:hover .rehab-hero-arrow {
+    transform: translateX(-4px);
+}
+
 .cta-btn.secondary {
     background: transparent;
     border: 2px solid var(--primary-color);
