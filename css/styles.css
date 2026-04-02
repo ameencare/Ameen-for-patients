@@ -947,6 +947,81 @@ input, select, textarea {
     box-shadow: var(--widget-shadow);
 }
 
+.physio-hero-widget {
+    display: block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #3B9FD8 0%, #3EB489 100%);
+    border-radius: var(--radius-xl);
+    padding: clamp(20px, 5vw, 28px);
+    margin-bottom: clamp(12px, 3vw, 16px);
+    box-shadow: 0 8px 32px rgba(59,159,216,0.3);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.physio-hero-widget:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(59,159,216,0.4);
+}
+
+.physio-hero-inner {
+    position: relative;
+    z-index: 1;
+}
+
+.physio-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.physio-hero-title {
+    font-size: clamp(1.2rem, 4vw, 1.6rem);
+    font-weight: 800;
+    color: white;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.physio-hero-desc {
+    font-size: clamp(0.85rem, 2.5vw, 0.95rem);
+    color: rgba(255,255,255,0.88);
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.physio-hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    color: #3B9FD8;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.physio-hero-bg-icon {
+    position: absolute;
+    bottom: -10px;
+    left: 16px;
+    font-size: 5rem;
+    opacity: 0.15;
+    line-height: 1;
+    pointer-events: none;
+}
+
 .services-title {
     font-size: var(--font-size-lg);
     font-weight: 700;
