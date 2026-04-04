@@ -27,7 +27,7 @@ const journeyStages = [
     step: 2,
     icon: CalendarCheck,
     title: "مرحلة التأهيل",
-    timeLabel: "أيام – أسابيع",
+    timeLabel: "أسابيع – أشهر",
     subtitle: "علاج يومي مكثف",
     isCritical: false,
     colorVar: "--stage-active",
