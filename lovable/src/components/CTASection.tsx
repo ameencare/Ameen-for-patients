@@ -25,21 +25,25 @@ const CTASection = () => {
 
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
             <a
-              href="#"
+              href="https://booking.ameen.care/enquire"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-secondary px-6 py-4 text-base font-semibold text-secondary-foreground transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]"
             >
               <CalendarCheck className="h-5 w-5" />
               احجز الآن
             </a>
             <a
-              href="#"
+              href="https://airtable.com/apppSpaCOnaAyYFZc/shrV5EKES18QVmMVH"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary-foreground/15 px-6 py-4 text-base font-semibold text-primary-foreground backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-foreground/25 active:scale-[0.98]"
             >
               <Stethoscope className="h-5 w-5" />
               اطلب استشارة
             </a>
             <a
-              href="https://wa.me/966500000000"
+              href="https://wa.me/966920034027"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل عبر واتساب"
