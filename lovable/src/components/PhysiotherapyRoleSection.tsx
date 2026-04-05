@@ -72,7 +72,7 @@ const PhysiotherapyRoleSection = () => {
             رحلتك الى العلاج
           </div>
           <h2 className="mb-3 text-3xl font-bold leading-snug tracking-tight text-foreground md:text-4xl">
-            كيف يساعد العلاج الطبيعي؟
+            دور العلاج الطبيعي بعد الجلطة الدماغية
           </h2>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-muted-foreground">
             العلاج الطبيعي المبكر بعد الجلطة يساعد على:
