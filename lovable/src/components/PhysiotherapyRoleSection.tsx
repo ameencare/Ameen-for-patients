@@ -141,7 +141,7 @@ const PhysiotherapyRoleSection = () => {
             دور العلاج الطبيعي بعد الجلطة الدماغية
           </h3>
           <p className="mx-auto max-w-2xl text-base text-muted-foreground">
-            كل مرحلة مهمة — ابدأ مبكرًا واستمر بثبات
+            تعرّف على أهمية العلاج الطبيعي في استعادة الحركة والتوازن بعد الجلطة - خطوة بخطوة
           </p>
         </motion.div>
 
