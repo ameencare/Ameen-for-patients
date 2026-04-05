@@ -138,7 +138,7 @@ const PhysiotherapyRoleSection = () => {
             الوقت الذهبي للتعافي
           </div>
           <h3 className="text-2xl font-bold text-foreground md:text-3xl mb-2">
-            رحلة التعافي بعد الجلطة
+            دور العلاج الطبيعي بعد الجلطة الدماغية
           </h3>
           <p className="mx-auto max-w-2xl text-base text-muted-foreground">
             كل مرحلة مهمة — ابدأ مبكرًا واستمر بثبات
