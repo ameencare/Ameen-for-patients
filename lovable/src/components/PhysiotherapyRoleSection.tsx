@@ -110,7 +110,7 @@ const PhysiotherapyRoleSection = () => {
             <div className="p-8 md:p-10 flex items-center">
               <div className="text-right">
                 <p className="text-lg leading-relaxed text-muted-foreground mb-4">
-                  برامج التأهيل تساعد المرضى على استعادة المهارات المتأثرة بالجلطة وتحسين جودة حياتهم بشكل ملحوظ.
+                  العلاج الطبيعي وبقية التخصصات التأهيلية تساعد المرضى على استعادة المهارات المتأثرة بالجلطة وتحسين جودة حياتهم بشكل ملحوظ.
                 </p>
                 <p className="text-lg leading-relaxed text-muted-foreground">
                   ويعتبر التأهيل المنزلي فعالًا، حيث يتيح للمريض التدريب في بيئته الطبيعية، مما يسهل تطبيق المهارات المكتسبة في حياته اليومية.
