@@ -26,7 +26,7 @@ const riskCategories = [
     icon: Heart,
     image: riskMedicalImg,
     color: "destructive" as const,
-    items: ["ضغط الدم", "السكري", "الكوليسترول", "الرجفان الأذيني"],
+    items: ["ارتفاع ضغط الدم", "السكري", "الكوليسترول", "الرجفان الأذيني"],
   },
   {
     title: "نمط الحياة",
