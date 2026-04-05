@@ -113,7 +113,11 @@ const StrokeDefinitionSection = () => {
             </div>
 
             {/* Risk Factors - Visual Tiles */}
-            <p className="text-base font-semibold text-foreground text-right mb-5">عوامل الخطر:</p>
+            <p className="text-base text-foreground text-right mb-5 leading-relaxed">
+              عوامل الخطر للجلطة الدماغية هي أمور أو حالات تزيد من احتمال حدوثها، لكنها لا تعني أنها ستحدث حتمًا.
+              وتنقسم إلى نوعين: عوامل لا يمكن تغييرها وعوامل يمكن التحكم بها مثل العوامل الصحية ونمط الحياة.
+              معرفة هذه العوامل تساعد على تقليل خطر الإصابة بها والوقاية منها مثل:
+            </p>
             <div className="grid gap-5 sm:grid-cols-3">
               {riskCategories.map((cat, ci) => {
                 const colors = colorMap[cat.color];
