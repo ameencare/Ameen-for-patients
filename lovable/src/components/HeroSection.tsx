@@ -27,8 +27,8 @@ const HeroSection = () => {
             <h1 className="mb-5 font-bold tracking-tight text-primary-foreground md:text-5xl lg:text-6xl text-[40px]">
               ما بعد الجلطة: طريق التعافي يبدأ بالعلاج الطبيعي
             </h1>
-            <p className="mb-8 text-lg leading-relaxed text-primary-foreground/90 max-w-xl">
-              العلاج الطبيعي المبكر بعد الجلطة يساعد على تحسين الحركة والتوازن وتقليل الإعاقة، وفق توصيات وزارة الصحة السعودية.
+            <p className="mb-8 text-primary-foreground/90 max-w-xl text-[16px]">
+              ابدأ مبكرًا… العلاج الطبيعي يزيد فرص التعافي ويحسن الحركة والتوازن ويقلل من الإعاقة.
             </p>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
