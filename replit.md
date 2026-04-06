@@ -35,10 +35,15 @@ A modern Arabic RTL (Right-to-Left) mobile-first web application designed as a L
 - **Brand Assets**: Logo stored in /assets/logo.png
 
 ## Running the Application
-The application runs on a simple Python HTTP server on port 5000.
+The application runs on a Flask HTTP server on port 5000.
 
 ```bash
 python server.py
+```
+
+In production (deployment), it runs via gunicorn:
+```bash
+gunicorn --bind=0.0.0.0:5000 --reuse-port server:app
 ```
 
 ## Lovable (React) App Integration
