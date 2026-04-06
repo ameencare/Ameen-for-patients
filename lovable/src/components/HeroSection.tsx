@@ -24,8 +24,8 @@ const HeroSection = () => {
             <div className="mb-6">
               <img src={logoImage} alt="شركة أمين للرعاية الطبية المنزلية" className="h-20 md:h-24 w-auto drop-shadow-lg" />
             </div>
-            <h1 className="mb-5 text-4xl font-bold leading-[1.15] tracking-tight text-primary-foreground md:text-5xl lg:text-6xl">
-              استعد حركتك بالعلاج الطبيعي بعد الجلطة الدماغية
+            <h1 className="mb-5 font-bold tracking-tight text-primary-foreground md:text-5xl lg:text-6xl text-[40px]">
+              ما بعد الجلطة: طريق التعافي يبدأ بالعلاج الطبيعي
             </h1>
             <p className="mb-8 text-lg leading-relaxed text-primary-foreground/90 max-w-xl">
               العلاج الطبيعي المبكر بعد الجلطة يساعد على تحسين الحركة والتوازن وتقليل الإعاقة، وفق توصيات وزارة الصحة السعودية.
