@@ -7,6 +7,14 @@ LOVABLE_DIST = os.path.join(ROOT_DIR, "lovable-dist")
 app = Flask(__name__, static_folder=None)
 
 
+@app.after_request
+def add_no_cache_headers(response):
+    response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+    response.headers["Pragma"] = "no-cache"
+    response.headers["Expires"] = "0"
+    return response
+
+
 @app.route("/lovable/", defaults={"path": ""})
 @app.route("/lovable/<path:path>")
 def serve_lovable(path):
