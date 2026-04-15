@@ -2440,6 +2440,19 @@ input, select, textarea {
 /* ==================== */
 /* Rehab Hero Widget    */
 /* ==================== */
+.rehab-widgets-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+@media (min-width: 640px) {
+    .rehab-widgets-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
 .rehab-hero-widget {
     display: block;
     text-decoration: none;
@@ -2450,9 +2463,20 @@ input, select, textarea {
     border-radius: var(--radius-xl);
     box-shadow: var(--widget-shadow);
     overflow: hidden;
-    margin-top: 20px;
     transition: all var(--transition-normal);
     cursor: pointer;
+}
+
+.rehab-hero-gradient {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rehab-hero-icon {
+    width: 72px;
+    height: 72px;
+    opacity: 0.95;
 }
 
 .rehab-hero-widget:hover {
