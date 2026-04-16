@@ -8,10 +8,10 @@ const ease: [number, number, number, number] = [0.2, 0, 0, 1];
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-slate-900 pt-16">
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-primary pt-16">
       <div className="absolute inset-0">
-        <img src={heroImage} alt="العلاج الطبيعي بعد تبديل مفصل الركبة" className="h-full w-full object-cover opacity-60" />
-        <div className="absolute inset-0 bg-gradient-to-l from-slate-900/80 via-slate-900/60 to-slate-900/30" />
+        <img src={heroImage} alt="العلاج الطبيعي بعد تبديل مفصل الركبة" className="h-full w-full object-cover opacity-25" />
+        <div className="absolute inset-0 bg-gradient-to-l from-[hsl(27,75%,55%)]/95 via-[hsl(27,70%,58%)]/80 to-[hsl(30,65%,62%)]/60" />
       </div>
 
       <div className="container relative z-10 py-12 md:py-20">
@@ -24,10 +24,10 @@ const HeroSection = () => {
             <div className="mb-6">
               <img src={logoImage} alt="شركة أمين للرعاية الطبية المنزلية" className="h-20 md:h-24 w-auto drop-shadow-[0_4px_12px_rgba(0,0,0,0.3)]" />
             </div>
-            <h1 className="mb-5 text-2xl font-bold leading-[1.15] tracking-tight text-white sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
+            <h1 className="mb-5 text-2xl font-bold leading-[1.15] tracking-tight text-slate-900 sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
               العلاج الطبيعي بعد عملية (تبديل مفصل الركبة)
             </h1>
-            <p className="mb-8 text-lg leading-relaxed max-w-xl text-white/85">
+            <p className="mb-8 text-lg leading-relaxed max-w-xl text-accent-foreground">
               بعد عملية تبديل مفصل الركبة، يُعد العلاج الطبيعي الخطوة الأهم لاستعادة الحركة والعودة لحياتك الطبيعية بأمان وثقة.
             </p>
 
