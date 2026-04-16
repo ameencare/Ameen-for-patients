@@ -152,8 +152,8 @@ const PhysiotherapyRoleSection = () => {
                   </div>
                 </motion.div>
 {isGrade4 && (
-                  <Link
-                    to="/post-surgery-rehab"
+                  <a
+                    href="/knee-replacement/"
                     className="group/btn relative inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-l from-destructive to-destructive/80 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-destructive/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-destructive/30 active:scale-[0.97] cursor-pointer overflow-hidden"
                   >
                     <span className="absolute inset-0 bg-white/10 opacity-0 transition-opacity duration-300 group-hover/btn:opacity-100" />
@@ -161,7 +161,7 @@ const PhysiotherapyRoleSection = () => {
                       العلاج الطبيعي بعد تبديل المفصل
                       <ExternalLink className="h-4 w-4 transition-transform duration-300 group-hover/btn:-translate-x-1" />
                     </span>
-                  </Link>
+                  </a>
                 )}
               </div>
             );
