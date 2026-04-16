@@ -206,7 +206,7 @@ const HomeRehabSection = () => {
               احجز جلسة علاج طبيعي الآن
             </a>
             <a
-              href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
+              href="https://airtable.com/apppSpaCOnaAyYFZc/shrV5EKES18QVmMVH"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-muted px-6 py-4 text-base font-semibold text-foreground transition-all duration-300 hover:-translate-y-1 hover:bg-accent active:scale-[0.98]">
@@ -214,7 +214,7 @@ const HomeRehabSection = () => {
               اطلب استشارة هاتفية مجانية
             </a>
             <a
-              href="https://wa.me/966500000000"
+              href="https://wa.me/966920034027"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل عبر واتساب"

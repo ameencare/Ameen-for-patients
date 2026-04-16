@@ -39,7 +39,7 @@ const Navbar = () => {
           className="h-12 md:h-14 w-auto"
         />
         <a
-          href="tel:+966500000000"
+          href="tel:920034027"
           className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors ${
             scrolled
               ? "bg-primary text-primary-foreground"

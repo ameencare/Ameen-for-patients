@@ -123,11 +123,11 @@ const HomeRehabSection = () => {
               <CalendarCheck className="h-5 w-5" />
               احجز جلسة تأهيل بعد العملية
             </a>
-            <a href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-muted px-6 py-4 text-base font-semibold text-foreground transition-all duration-300 hover:-translate-y-1 hover:bg-accent active:scale-[0.98]">
+            <a href="https://airtable.com/apppSpaCOnaAyYFZc/shrV5EKES18QVmMVH" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-muted px-6 py-4 text-base font-semibold text-foreground transition-all duration-300 hover:-translate-y-1 hover:bg-accent active:scale-[0.98]">
               <Stethoscope className="h-5 w-5" />
               اطلب استشارة هاتفية مجانية
             </a>
-            <a href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب"
+            <a href="https://wa.me/966920034027" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب"
               className="inline-flex h-16 w-16 items-center justify-center rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg active:scale-[0.98]">
               <img src={whatsappIcon} alt="واتساب" className="h-full w-full object-cover" />
             </a>

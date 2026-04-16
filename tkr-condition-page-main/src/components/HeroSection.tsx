@@ -41,7 +41,7 @@ const HeroSection = () => {
                 احجز جلسة علاج طبيعي
               </a>
               <a
-                href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
+                href="https://airtable.com/apppSpaCOnaAyYFZc/shrV5EKES18QVmMVH"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-white/15 px-7 py-4 text-base font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white/25 active:scale-[0.98]">
@@ -49,7 +49,7 @@ const HeroSection = () => {
                 اطلب استشارة مجانية
               </a>
             <a
-              href="https://wa.me/966500000000"
+              href="https://wa.me/966920034027"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل عبر واتساب"

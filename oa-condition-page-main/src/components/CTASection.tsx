@@ -3,6 +3,7 @@ import { CalendarCheck, Stethoscope } from "lucide-react";
 import whatsappIcon from "@/assets/whatsapp-icon.png";
 
 const BOOKING_URL = "https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2";
+const CONSULTATION_URL = "https://airtable.com/apppSpaCOnaAyYFZc/shrV5EKES18QVmMVH";
 const ease: [number, number, number, number] = [0.2, 0, 0, 1];
 
 const CTASection = () => {
@@ -35,7 +36,7 @@ const CTASection = () => {
               احجز الآن
             </a>
             <a
-              href={BOOKING_URL}
+              href={CONSULTATION_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary-foreground/15 px-6 py-4 text-base font-semibold text-primary-foreground backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-foreground/25 active:scale-[0.98]"
@@ -44,7 +45,7 @@ const CTASection = () => {
               اطلب استشارة
             </a>
             <a
-              href="https://wa.me/966500000000"
+              href="https://wa.me/966920034027"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل عبر واتساب"
