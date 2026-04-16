@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Bike, Dumbbell, ArrowUp, Footprints, Star, Clock, TrendingUp, CalendarCheck, Brain, Activity, Sparkles, AlertTriangle, Layers, Scissors, ChevronLeft } from "lucide-react";
+import { Bike, Dumbbell, ArrowUp, Footprints, Star, Clock, TrendingUp, CalendarCheck, Brain, Activity, Sparkles, AlertTriangle } from "lucide-react";
 import benefitsImage from "@/assets/benefits-exercises.jpg";
 
 const ease: [number, number, number, number] = [0.2, 0, 0, 1];
@@ -309,98 +309,6 @@ const PhysiotherapyRoleSection = () => {
           </div>
         </div>
 
-        {/* Related Topics Widgets */}
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.2, ease }}
-          className="mx-auto max-w-5xl mt-16">
-          <div className="grid gap-5 sm:grid-cols-3">
-
-            {/* Widget 1 */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: 0.1, ease }}
-              className="group flex flex-col rounded-3xl bg-card overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer"
-              style={{ boxShadow: 'var(--shadow-card)' }}>
-              <div className="flex items-center justify-center h-24 bg-secondary/10">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-secondary/20 group-hover:bg-secondary/30 transition-colors duration-300">
-                  <Brain className="h-7 w-7 text-secondary" />
-                </div>
-              </div>
-              <div className="flex flex-col flex-1 p-6 text-right">
-                <h3 className="text-base font-bold text-foreground leading-snug mb-2">
-                  دور العلاج الطبيعي بعد الجلطة الدماغية
-                </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground flex-1">
-                  كيف يساعد العلاج الطبيعي المبكر على استعادة الحركة وتحسين جودة الحياة بعد الجلطة.
-                </p>
-                <div className="mt-4 flex items-center justify-end gap-1 text-sm font-semibold text-secondary">
-                  اقرأ المزيد
-                  <ChevronLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-0.5" />
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Widget 2 */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: 0.2, ease }}
-              className="group flex flex-col rounded-3xl bg-card overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer"
-              style={{ boxShadow: 'var(--shadow-card)' }}>
-              <div className="flex items-center justify-center h-24 bg-stage-progress/10">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-stage-progress/20 group-hover:bg-stage-progress/30 transition-colors duration-300">
-                  <Layers className="h-7 w-7 text-stage-progress" />
-                </div>
-              </div>
-              <div className="flex flex-col flex-1 p-6 text-right">
-                <h3 className="text-base font-bold text-foreground leading-snug mb-2">
-                  احتكاك الركبة (خشونة المفصل): كل ما تحتاج معرفته
-                </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground flex-1">
-                  أسباب خشونة الركبة وأعراضها وكيف يخفف العلاج الطبيعي الألم ويحسّن الحركة.
-                </p>
-                <div className="mt-4 flex items-center justify-end gap-1 text-sm font-semibold" style={{ color: 'hsl(var(--stage-progress))' }}>
-                  اقرأ المزيد
-                  <ChevronLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-0.5" />
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Widget 3 */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: 0.3, ease }}
-              className="group flex flex-col rounded-3xl bg-card overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer"
-              style={{ boxShadow: 'var(--shadow-card)' }}>
-              <div className="flex items-center justify-center h-24 bg-stage-urgent/10">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-stage-urgent/20 group-hover:bg-stage-urgent/30 transition-colors duration-300">
-                  <Scissors className="h-7 w-7 text-stage-urgent" />
-                </div>
-              </div>
-              <div className="flex flex-col flex-1 p-6 text-right">
-                <h3 className="text-base font-bold text-foreground leading-snug mb-2">
-                  العلاج الطبيعي بعد عملية تبديل مفصل الركبة
-                </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground flex-1">
-                  خطوات التأهيل ما بعد العملية لاستعادة قوة الركبة والعودة لممارسة حياتك بشكل طبيعي.
-                </p>
-                <div className="mt-4 flex items-center justify-end gap-1 text-sm font-semibold text-stage-urgent">
-                  اقرأ المزيد
-                  <ChevronLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-0.5" />
-                </div>
-              </div>
-            </motion.div>
-
-          </div>
-        </motion.div>
 
       </div>
     </section>
