@@ -33,13 +33,17 @@ const HeroSection = () => {
 
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
-                href="#booking"
+                href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-[hsl(210,80%,45%)] px-7 py-4 text-base font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-[hsl(210,80%,40%)] active:scale-[0.98]">
                 <CalendarCheck className="h-5 w-5" />
                 احجز جلسة علاج طبيعي
               </a>
               <a
-                href="#consultation"
+                href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-white/15 px-7 py-4 text-base font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white/25 active:scale-[0.98]">
                 <Stethoscope className="h-5 w-5" />
                 اطلب استشارة مجانية

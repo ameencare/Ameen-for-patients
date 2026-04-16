@@ -4,6 +4,7 @@ from flask import Flask, send_from_directory, abort
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 LOVABLE_DIST = os.path.join(ROOT_DIR, "lovable-dist")
 TKR_DIST = os.path.join(ROOT_DIR, "tkr-condition-page-main", "dist")
+OA_DIST = os.path.join(ROOT_DIR, "oa-condition-page-main", "dist")
 
 app = Flask(__name__, static_folder=None)
 
@@ -19,6 +20,14 @@ def add_no_cache_headers(response):
 @app.route("/knee-arthritis/", defaults={"path": ""})
 @app.route("/knee-arthritis/<path:path>")
 def serve_knee_arthritis(path):
+    if path and os.path.isfile(os.path.join(OA_DIST, path)):
+        return send_from_directory(OA_DIST, path)
+    return send_from_directory(OA_DIST, "index.html")
+
+
+@app.route("/knee-replacement/", defaults={"path": ""})
+@app.route("/knee-replacement/<path:path>")
+def serve_knee_replacement(path):
     if path and os.path.isfile(os.path.join(TKR_DIST, path)):
         return send_from_directory(TKR_DIST, path)
     return send_from_directory(TKR_DIST, "index.html")

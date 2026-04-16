@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { CalendarCheck, Stethoscope } from "lucide-react";
 import whatsappIcon from "@/assets/whatsapp-icon.png";
 
+const BOOKING_URL = "https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2";
 const ease: [number, number, number, number] = [0.2, 0, 0, 1];
 
 const CTASection = () => {
@@ -22,11 +23,11 @@ const CTASection = () => {
             كلما بدأت التأهيل مبكرًا بعد تبديل المفصل، زادت فرصتك في استعادة حركتك الكاملة. فريقنا جاهز لمساعدتك.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
-            <a href="#" className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-4 text-base font-semibold text-primary transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]">
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-4 text-base font-semibold text-primary transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]">
               <CalendarCheck className="h-5 w-5" />
               احجز جلسة تأهيل الآن
             </a>
-            <a href="#" className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary-foreground/15 px-6 py-4 text-base font-semibold text-primary-foreground backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-foreground/25 active:scale-[0.98]">
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary-foreground/15 px-6 py-4 text-base font-semibold text-primary-foreground backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-foreground/25 active:scale-[0.98]">
               <Stethoscope className="h-5 w-5" />
               اطلب استشارة
             </a>

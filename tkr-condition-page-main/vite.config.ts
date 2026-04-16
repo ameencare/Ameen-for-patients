@@ -5,7 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: "/knee-arthritis/",
+  base: "/knee-replacement/",
   server: {
     host: "::",
     port: 8080,

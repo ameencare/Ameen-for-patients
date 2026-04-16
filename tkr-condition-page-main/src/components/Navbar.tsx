@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Phone } from "lucide-react";
+import { Phone, ArrowRight } from "lucide-react";
 import logoImage from "@/assets/logo-ameen.png";
 
 const Navbar = () => {
@@ -20,6 +20,19 @@ const Navbar = () => {
       }`}
     >
       <div className="container flex items-center justify-between py-3">
+        <div className="flex items-center gap-2">
+          <a
+            href="/"
+            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+              scrolled
+                ? "bg-muted text-foreground hover:bg-accent"
+                : "bg-black/20 text-white backdrop-blur-sm hover:bg-black/30"
+            }`}
+          >
+            <ArrowRight className="h-4 w-4" />
+            الرئيسية
+          </a>
+        </div>
         <img
           src={logoImage}
           alt="شركة أمين للرعاية الطبية المنزلية"
