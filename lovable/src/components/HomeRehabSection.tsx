@@ -201,7 +201,7 @@ const HomeRehabSection = () => {
 
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
             <a
-              href="https://booking.ameen.care/enquire"
+              href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-4 text-base font-bold text-primary-foreground transition-all duration-300 hover:-translate-y-1 hover:shadow-lg active:scale-[0.98]">

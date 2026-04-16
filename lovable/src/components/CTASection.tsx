@@ -25,7 +25,7 @@ const CTASection = () => {
 
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
             <a
-              href="https://booking.ameen.care/enquire"
+              href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-secondary px-6 py-4 text-base font-semibold text-secondary-foreground transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]"
