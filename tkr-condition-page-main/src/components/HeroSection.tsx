@@ -36,7 +36,7 @@ const HeroSection = () => {
                 href="https://airtable.com/apppSpaCOnaAyYFZc/shrRlfwCWkVKxeaC2"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-white text-primary px-7 py-4 text-base font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-white/90 active:scale-[0.98]">
+                className="inline-flex items-center justify-center gap-2 rounded-xl px-7 py-4 text-base font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:bg-white/90 active:scale-[0.98] bg-[#2D7CCB] text-[#ffffff]">
                 <CalendarCheck className="h-5 w-5" />
                 احجز جلسة علاج طبيعي
               </a>
