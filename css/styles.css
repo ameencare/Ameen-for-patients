@@ -81,6 +81,7 @@ body {
     -moz-osx-font-smoothing: grayscale;
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
 }
 
 /* Animated background blobs */
@@ -116,6 +117,13 @@ body::after {
     0%, 100% { transform: translate(0, 0) scale(1); }
     33% { transform: translate(30px, -30px) scale(1.05); }
     66% { transform: translate(-20px, 20px) scale(0.95); }
+}
+
+@media (max-width: 767px) {
+    body::before,
+    body::after {
+        display: none;
+    }
 }
 
 a {
@@ -378,6 +386,7 @@ input, select, textarea {
     max-width: 700px;
     margin: 0 auto;
     padding: clamp(20px, 5vw, 32px) clamp(16px, 4vw, 20px);
+    padding-top: calc(64px + clamp(20px, 5vw, 32px));
     background: transparent !important;
 }
 
@@ -882,12 +891,7 @@ input, select, textarea {
     background: rgba(0, 0, 0, 0.4);
 }
 
-@media (min-width: 481px) {
-    .review-card {
-        flex: 0 0 50%;
-        min-width: 50%;
-    }
-    
+@media (min-width: 768px) {
     .review-card img {
         max-height: 450px;
     }
@@ -957,13 +961,19 @@ input, select, textarea {
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: clamp(8px, 2vw, 12px);
 }
 
-@media (max-width: 480px) {
+@media (min-width: 480px) {
     .services-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 640px) {
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 

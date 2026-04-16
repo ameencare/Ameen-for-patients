@@ -135,7 +135,7 @@ const PhysiotherapyRoleSection = () => {
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 0.5, delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
                   whileHover={{ y: -6, scale: 1.03, transition: { duration: 0.25, ease: [0.16, 1, 0.3, 1] } }}
-                  className={`aspect-square rounded-3xl border-2 ${colors.border} ${colors.bg} p-6 transition-shadow duration-300 hover:shadow-2xl ${isGrade4 ? "ring-2 ring-destructive/30" : ""} flex flex-col items-center justify-between text-center cursor-default`}
+                  className={`min-h-[260px] rounded-3xl border-2 ${colors.border} ${colors.bg} p-6 transition-shadow duration-300 hover:shadow-2xl ${isGrade4 ? "ring-2 ring-destructive/30" : ""} flex flex-col items-center justify-between text-center cursor-default`}
                 >
                   <div className={`flex h-14 w-14 items-center justify-center ${colors.gradeBg} text-white shadow-md text-lg font-medium rounded-xl`}>
                     {item.grade}

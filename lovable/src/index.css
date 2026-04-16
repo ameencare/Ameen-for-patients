@@ -92,6 +92,11 @@
   transition: width 0.1s linear;
 }
 
+/* Hide horizontal scrollbar (for scroll-snap carousels on mobile) */
+.overflow-x-auto::-webkit-scrollbar {
+  display: none;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

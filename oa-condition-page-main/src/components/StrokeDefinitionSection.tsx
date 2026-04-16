@@ -162,7 +162,7 @@ const StrokeDefinitionSection = () => {
 
             {/* Risk Factors - Visual Tiles */}
             <p className="text-base font-semibold text-foreground text-right mb-5">عوامل الخطر لاحتكاك المفصل هي أمور أو حالات تزيد من احتمال حدوثها، لكنها لا تعني أنها ستحدث حتمًا. وهي نوعان عوامل لا يمكن تغييرها وعوامل يمكن التحكم بها مثل العوامل الصحية ونمط الحياة. معرفة هذه العوامل تساعد على تقليل خطر الإصابة بها والوقاية منها مثل:</p>
-            <div className="grid gap-5 sm:grid-cols-3">
+            <div className="grid gap-5 grid-cols-2 sm:grid-cols-3">
               {riskCategories.map((cat, ci) => {
                 const colors = colorMap[cat.color];
                 return (

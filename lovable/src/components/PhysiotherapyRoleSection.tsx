@@ -240,7 +240,7 @@ const PhysiotherapyRoleSection = () => {
           </div>
 
           {/* Mobile: horizontal scroll */}
-          <div className="md:hidden -mx-4 px-4">
+          <div className="md:hidden -mx-6 px-6">
             <div className="flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory" style={{ scrollbarWidth: 'none' }}>
               {journeyStages.map((stage, i) => (
                 <motion.div

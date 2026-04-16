@@ -24,7 +24,7 @@ const HeroSection = () => {
             <div className="mb-6">
               <img src={logoImage} alt="شركة أمين للرعاية الطبية المنزلية" className="h-20 md:h-24 w-auto drop-shadow-lg" />
             </div>
-            <h1 className="mb-5 font-bold tracking-tight text-primary-foreground md:text-5xl lg:text-6xl text-[40px]">
+            <h1 className="mb-5 font-bold tracking-tight text-primary-foreground text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
               ما بعد الجلطة: طريق التعافي يبدأ بالعلاج الطبيعي
             </h1>
             <p className="mb-8 text-primary-foreground/90 max-w-xl text-[16px]">
@@ -53,7 +53,7 @@ const HeroSection = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل عبر واتساب"
-              className="inline-flex h-16 w-16 items-center justify-center rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg active:scale-[0.98]">
+              className="inline-flex h-16 w-16 items-center justify-center rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg active:scale-[0.98] self-center sm:self-auto">
               <img src={whatsappIcon} alt="واتساب" className="h-full w-full object-cover" />
             </a>
             </div>

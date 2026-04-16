@@ -49,7 +49,7 @@ const CTASection = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل عبر واتساب"
-              className="inline-flex h-16 w-16 items-center justify-center rounded-lg overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]"
+              className="inline-flex h-16 w-16 items-center justify-center rounded-lg overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] self-center sm:self-auto"
             >
               <img src={whatsappIcon} alt="واتساب" className="h-full w-full object-cover" />
             </a>
