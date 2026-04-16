@@ -33,8 +33,8 @@ def serve_knee_replacement(path):
     return send_from_directory(TKR_DIST, "index.html")
 
 
-@app.route("/lovable/", defaults={"path": ""})
-@app.route("/lovable/<path:path>")
+@app.route("/Stroke/", defaults={"path": ""})
+@app.route("/Stroke/<path:path>")
 def serve_lovable(path):
     if path and os.path.isfile(os.path.join(LOVABLE_DIST, path)):
         return send_from_directory(LOVABLE_DIST, path)
