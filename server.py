@@ -3,6 +3,7 @@ from flask import Flask, send_from_directory, abort
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 LOVABLE_DIST = os.path.join(ROOT_DIR, "lovable-dist")
+TKR_DIST = os.path.join(ROOT_DIR, "tkr-condition-page-main", "dist")
 
 app = Flask(__name__, static_folder=None)
 
@@ -13,6 +14,14 @@ def add_no_cache_headers(response):
     response.headers["Pragma"] = "no-cache"
     response.headers["Expires"] = "0"
     return response
+
+
+@app.route("/knee-arthritis/", defaults={"path": ""})
+@app.route("/knee-arthritis/<path:path>")
+def serve_knee_arthritis(path):
+    if path and os.path.isfile(os.path.join(TKR_DIST, path)):
+        return send_from_directory(TKR_DIST, path)
+    return send_from_directory(TKR_DIST, "index.html")
 
 
 @app.route("/lovable/", defaults={"path": ""})
